@@ -7,6 +7,7 @@ This page is intended to document the release process of Stackless Python.
 1. Compile with STACKLESS.
 1. Run the Python standard library unit tests with debug and regular builds.
 1. Run the Stackless Python unit tests with debug and regular builds.
+1. If compiling and running on Windows, repeat on Linux.
 1. Update Stackless/changelog.txt: add the release date, add missing changes.
 1. Tag the release.
 1. Push to bitbucket.
