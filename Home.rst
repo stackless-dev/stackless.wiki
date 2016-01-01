@@ -67,12 +67,8 @@ Installation
 ------------
 
 Our `download page. <Download>`_ provides released source archives
-and a few pre-compiled installers[*]_. Alternatively you fetch the latest
+and a few pre-compiled installers [*]_. Alternatively you fetch the latest
 source from this `Mercurial <Mercurial>`_ repository.
-
-.. [*] Many years ago we used to provide precompiled binaries, suitable to
-     install over those in your existing Python installation. This installation
-     method is now deprecated.
 
 If you need to compile your own copy from source, simply follow the instructions
 in the README file of the source code. The installation process dosn't differ
@@ -86,10 +82,8 @@ for information on how to use Stackless:
 
   - The documentation: `2.7.9 <http://stackless.readthedocs.org/en/v2.7.9-slp/>`_, `3.2.5 <http://stackless.readthedocs.org/en/v3.2.5-slp/>`_, `3.3.5 <http://stackless.readthedocs.org/en/v3.3.5-slp/>`_, `latest <https://stackless.readthedocs.org/>`_
   - The tutorial "`Introduction to Concurrent Programming with Stackless Python`_",
-    written by Grant Olson.[*]_
+    written by Grant Olson. [*]_
   - The mailing list archives_.
-
-.. [*] The original site is offline, the link points to a copy at the `Internet Archive Wayback Machine`_.
 
 Please feel free to email the `mailing list`_ with any
 questions you may have or to ask in the `IRC <IRC>`_ room.
@@ -161,6 +155,12 @@ which I forgot to add to this page...
 
 \... and Guido van Rossum for still not sending the
 Spanish Inquisition.
+
+.. [*] Many years ago we used to provide precompiled binaries, suitable to
+     install over those in your existing Python installation. This installation
+     method is now deprecated.
+
+.. [*] The original site is offline, the link points to a copy at the `Internet Archive Wayback Machine`_.
 
 .. _Examples : https://bitbucket.org/stackless-dev/stacklessexamples/overview
 
