@@ -24,17 +24,17 @@ Features
 For all the convenience gained through using Stackless,
 there is really only a minimal amount of functionality
 exposed through the stackless module. You can get
-more familiar with these aspects by reading the 
+more familiar with these aspects by reading the
 nformation provided in the following pages:
 
-  - Microthreads_: tasklets wrap functions allowing
+  - `Microthreads <Tasklets.rst>`_: tasklets wrap functions allowing
     them to be launched as microthreads.
-  - `Channels`:trac:: channels can be used for
+  - `Channels <Channels.rst>`_ channels can be used for
     bidirectional communication between tasklets.
-  - `Scheduling`:trac:: a round robin scheduler is built
+  - `Scheduling <Scheduling.rst>`_ a round robin scheduler is built
     in. It can be used to schedule tasklets either
     cooperatively or preemptively.
-  - Serialisation_: tasklets can be serialised to disk
+  - `Serialisation <Pickling.rst>`_: tasklets can be serialised to disk
     through pickling for later resumption of execution.
 
 Further reading material
@@ -80,7 +80,7 @@ Old documentation can also be found on the
 Stackless Development
 =====================
 
-If you found a `bug <https://bitbucket.org/stackless-dev/stackless/issues?status=new&status=open>`_, 
+If you found a `bug <https://bitbucket.org/stackless-dev/stackless/issues?status=new&status=open>`_,
 want to `browse the source code <https://bitbucket.org/stackless-dev/stackless/src>`_,
 or have a `pull request <https://confluence.atlassian.com/display/BITBUCKET/Work+with+pull+requests>`_,
 have a look at the `Stackless project page <https://bitbucket.org/stackless-dev/stackless>`_
@@ -111,8 +111,8 @@ quite easily:
      <input type="hidden" name="no_shipping" value="1"/>
      <input type="hidden" name="return" value="http://www.stackless.com/wiki/Thanks"/>
      <input type="hidden" name="cancel_return" value="http://www.stackless.com/"/>
-     <input name="submit" type="image" 
-       src="/chrome/site/img/logo_small.png" 
+     <input name="submit" type="image"
+       src="/chrome/site/img/logo_small.png"
        alt="Make payments with PayPal - it's fast, free and secure!" align="middle" width="61" height="50" border="0"/>
             <span class="style6">&lt;- please click here for PayPal!</span>
    </form><br/>
