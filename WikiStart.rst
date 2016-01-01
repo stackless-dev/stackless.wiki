@@ -2,6 +2,18 @@
 About Stackless
 ===============
 
+.. note:: Technical problems during a system upgrade of www.stackless.com caused the
+   loss of the trac database. Since then www.stackless.com is down.
+
+   Because the current development activities have been moved to Bitbucket, Christian Tismer and I decided
+   not rebuild the track on www.stackless.com. Instead we will use this wiki.
+   Fortunately www.archive.org has a recent copy of stackless, even including most sources.
+   I extracted all relevant files from www.archive.org and made them available as
+   https://bitbucket.org/stackless-dev/stackless/downloads/pre2016_stackless.com_from_archive.org.tar.bz2
+
+   Now we're recreating the content of www.stackless.com here.
+
+
 An introduction for newcomers
 =============================
 
@@ -27,25 +39,25 @@ exposed through the stackless module. You can get
 more familiar with these aspects by reading the
 nformation provided in the following pages:
 
-  - `Microthreads <Tasklets.rst>`_: tasklets wrap functions allowing
+  - `Microthreads <Tasklets>`_: tasklets wrap functions allowing
     them to be launched as microthreads.
-  - `Channels <Channels.rst>`_ channels can be used for
+  - `Channels <Channels>`_ channels can be used for
     bidirectional communication between tasklets.
-  - `Scheduling <Scheduling.rst>`_ a round robin scheduler is built
+  - `Scheduling <Scheduling>`_ a round robin scheduler is built
     in. It can be used to schedule tasklets either
     cooperatively or preemptively.
-  - `Serialisation <Pickling.rst>`_: tasklets can be serialised to disk
+  - `Serialisation <Pickling>`_: tasklets can be serialised to disk
     through pickling for later resumption of execution.
 
 Further reading material
 ------------------------
 
-  - `FAQ`:trac:: frequently asked questions.
+  - `FAQ <FAQ>`_ frequently asked questions.
   - Examples_: useful or descriptive pieces of code that
     shows Stackless functionality in use.
-  - `Idioms`:trac:: common patterns in using Stackless
+  - `Idioms <Idioms>`_ common patterns in using Stackless
     Python in code.
-  - `Applications`:trac:: some of the businesses and
+  - `Applications <Applications>`_ some of the businesses and
     projects that Stackless Python has been used by.
 
 Getting started
@@ -54,27 +66,35 @@ Getting started
 Installation
 ------------
 
-You either need to compile your own copy from the source
-code in the `Mercurial`:trac: repository or alternatively
-obtain a provided `precompiled binaries`_, especially if
-you use Microsoft Windows, to install over those in your
-existing Python installation.
+Our `download page. <Download>`_ provides released source archives
+and a few pre-compiled installers[*]_. Alternatively you fetch the latest
+source from this `Mercurial <Mercurial>`_ repository.
+
+.. [*] Many years ago we used to provide precompiled binaries, suitable to
+     install over those in your existing Python installation. This installation
+     method is now deprecated.
+
+If you need to compile your own copy from source, simply follow the instructions
+in the README file of the source code. The installation process dosn't differ
+from regular C-Python.
 
 Learning to use Stackless
 -------------------------
 
-There are currently five main places that you can look to
+There are currently five main places that you can look
 for information on how to use Stackless:
 
   - The documentation: `2.7.9 <http://stackless.readthedocs.org/en/v2.7.9-slp/>`_, `3.2.5 <http://stackless.readthedocs.org/en/v3.2.5-slp/>`_, `3.3.5 <http://stackless.readthedocs.org/en/v3.3.5-slp/>`_, `latest <https://stackless.readthedocs.org/>`_
   - The tutorial "`Introduction to Concurrent Programming with Stackless Python`_",
-    written by Grant Olson. [mirror_]
-  - The mailing list `archives`_.
+    written by Grant Olson.[*]_
+  - The mailing list archives_.
+
+.. [*] The original site is offline, the link points to a copy at the `Internet Archive Wayback Machine`_.
 
 Please feel free to email the `mailing list`_ with any
-questions you may have or to ask in the `IRC`:trac: room.
+questions you may have or to ask in the `IRC <IRC>`_ room.
 
-Old documentation can also be found on the
+Very old documentation can also be found on the
 `original Stackless site`_.
 
 Stackless Development
@@ -86,12 +106,16 @@ or have a `pull request <https://confluence.atlassian.com/display/BITBUCKET/Work
 have a look at the `Stackless project page <https://bitbucket.org/stackless-dev/stackless>`_
 at Bitbucket.
 
+If you are a Stackless core developer, you may be interested in the following pages:
+
+1. `Release Process <Release Process>`_
+
 
 Support Stackless!
 ==================
 
 Developing Stackless into a rock solid basis for applications
-is a lot of hard work and it needs more `Sprints`:trac: and
+is a lot of hard work and it needs more `Sprints <Sprints>`_ and
 much of my personal time. You can help me by sending money.
 The more money I get for working on Stackless, the more I
 can reduce work on other projects, since I have to feed a
@@ -135,18 +159,18 @@ ongoing sponsorship, IronPort_ for hiring me part-time,
 Bernd Rinn for building RPM files, all the many other
 which I forgot to add to this page...
 
-... and Guido van Rossum for still not sending the
+\... and Guido van Rossum for still not sending the
 Spanish Inquisition.
 
-.. _Microthreads : /wiki/Tasklets
-.. _Serialisation : /wiki/Pickling
-.. _Examples : http://code.google.com/p/stacklessexamples/wiki/StacklessExamples
-.. _`Introduction to Concurrent Programming with Stackless Python` : http://www.grant-olson.net/python/intro-to-stackless-python
-.. _mirror : http://web.archive.org/web/20071001004937/http://members.verizon.net/olsongt/stackless/why_stackless.html
+.. _Examples : https://bitbucket.org/stackless-dev/stacklessexamples/overview
+
+.. The original site is no longer available: http://www.grant-olson.net/python/intro-to-stackless-python
+.. _`Introduction to Concurrent Programming with Stackless Python` : http://web.archive.org/web/20071001004937/http://members.verizon.net/olsongt/stackless/why_stackless.html
+.. _`Internet Archive Wayback Machine` : https://archive.org/web/
+
 .. _archives : http://www.stackless.com/pipermail/stackless
 .. _`mailing list` : http://www.stackless.com/mailman/listinfo/stackless
 .. _`original Stackless site`: http://zope.stackless.com/index_old.htm
 .. _Python : http://www.python.org/
-.. _`precompiled binaries`: /wiki/Download
 .. _CCPGames : http://www.ccpgames.com/
 .. _IronPort : http://www.ironport.com/
