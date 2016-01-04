@@ -15,6 +15,11 @@ One way to do this is to use an alternate method of
 yielding a tasklet, other than ``stackless.schedule()``.
 "BeNice" is another way.
 
+.. note:: Also have a look at the low level tasklet switching
+   methods `tasklet.run <http://stackless.readthedocs.org/en/latest/library/stackless/tasklets.html#tasklet.run>`_
+   and `tasklet.switch <http://stackless.readthedocs.org/en/latest/library/stackless/tasklets.html#tasklet.switch>`_. They were
+   not available, at the time this idiom was developd.
+
 **Idiom:**
 
 .. code-block:: python
@@ -102,7 +107,13 @@ or a little extra work when creating them.
 A way to do the same thing, but to avoid a using the custom
 function, or extra boilerplate is to override the tasklet
 class's ``__call__()`` function. This way, any tasklets
-created naturally get managed how you want.
+created **naturally** get managed how you want.
+
+.. warning:: This idiom only works for the most traditional way to setup tasklets:
+   ``tasklet(function)(*args)``.
+   Be aware that there are many other ways to create and setup tasklets.
+   Read the chapter `Tasklet Life Cycle <http://stackless.readthedocs.org/en/latest/library/stackless/tasklets.html#tasklet-life-cycle>`_
+   of the manual to get an idea.
 
 **Idiom**:
 
@@ -143,7 +154,7 @@ created naturally get managed how you want.
   Managed function returned.
 
 Naming
-==========
+======
 
 Naming your tasklets allows them to be distinguished from each other.
 
