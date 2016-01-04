@@ -2,18 +2,12 @@
 Downloads
 =========
 
-.. note::
-
-  All downloadable binaries and checksums are
-  `mirrored here`_. If you wish an independent
-  source to verify checksums from, it may also
-  serve that purpose.
 
 Source Code
 ===========
 
 If for some reason, you are not able to obtain the source
-code from the appropriate branch in the `Mercurial`:trac:
+code from the appropriate branch in the `Mercurial <Mercurial>`_
 repository, you can download it directly from here:
 
 - Python 3.4.2: `stackless-342-export.tar.xz`_ (13.7 MB) (md5_ 15c82e4d8634552e9d7a3fe617ca6075)
@@ -41,9 +35,8 @@ The following GNU/Debian 7.2 64-bit packages (/opt is installation root) are pro
 Other variants
 ~~~~~~~~~~~~~~
 
-Please use the `Mercurial`:trac: repository to compile
-your own copy of Stackless Python. The directory structure
-follows that of the main Python repository.
+Please use the source code to compile
+your own copy of Stackless Python.
 
 Alternatively, for the versions of Stackless which it
 supports, you may be able to make use of the
@@ -71,11 +64,9 @@ Microsoft Windows users
 -----------------------
 
 If you do not wish to compile Stackless Python yourself,
-we provide three ways in which you can install a precompiled
-version. The most straightforward way is using one of the
-provided installers, while the less straightforward way is
-converting an existing Python installation into a Stackless
-one.
+we provide precompiled MSI installers. These installers can be used instead of the
+corresponding regular C-Python installer. Alternatively you can install them alongside
+C-Python, if you choose the "Install just for me" option.
 
 Installers
 ----------
@@ -127,18 +118,13 @@ Documentation
   chm	                   python279sl.chm_	                  5.9 Mb      8ec553b89b283909ef7b375dcbdd8911
 ========== ================================================ ============ ===================================
 
-A mirror of these downloads is available on disinterest.org_.
-The MD5 checksums listed both here, and on the mirror,
-should match.
-
 
 Archived Downloads
 ==================
 
-Downloads for older versions of Stackless Python can be found on the `archived downloads`_ page.
+Downloads for older versions of Stackless Python can be found on the `archived downloads <Archives>`_ page.
 
-.. _`mirrored here`: http://disinterest.org/resource/stackless/binaries/
-.. _md5: /wiki/MD5
+.. _md5: MD5
 .. _`stackless-342-export.tar.xz`: http://www.stackless.com/binaries/stackless-342-export.tar.xz
 .. _`stackless-336-export.tar.xz`: http://www.stackless.com/binaries/stackless-336-export.tar.xz
 .. _`stackless-325-export.tar.bz2`: http://www.stackless.com/binaries/stackless-325-export.tar.bz2
@@ -148,7 +134,7 @@ Downloads for older versions of Stackless Python can be found on the `archived d
 .. _`stackless3.2_3.2.2-2_amd64.deb`: http://www.stackless.com/binaries/stackless3.2_3.2.2-2_amd64.deb
 .. _`stackless2.7_2.7.6-1_amd64.deb`: http://www.stackless.com/binaries/stackless2.7_2.7.6-1_amd64.deb
 .. _`stackless2.6_2.6.5-1_amd64.deb`: http://www.stackless.com/binaries/stackless2.6_2.6.5-1_amd64.deb
-.. _StaticPython : http://code.google.com/p/pts-mini-gpl/wiki/StaticPython
+.. _StaticPython : https://github.com/pts/staticpython
 .. _`stackless-3.4.2-macosx10.8-2015-02-15.dmg` : http://www.stackless.com/binaries/stackless-3.4.2-macosx10.8-2015-02-15.dmg
 .. _`stackless-3.3.5-macosx10.7-2014-07-28.dmg` : http://www.stackless.com/binaries/stackless-3.3.5-macosx10.7-2014-07-28.dmg
 .. _`stackless-2.7.8-macosx10.9-2014-07-12.dmg` : http://www.stackless.com/binaries/stackless-2.7.8-macosx10.9-2014-07-12.dmg
@@ -159,9 +145,6 @@ Downloads for older versions of Stackless Python can be found on the `archived d
 .. _`python-3.3.6-stackless.msi` : http://www.stackless.com/binaries/python-3.3.6150-stackless.msi
 .. _`python-2.7.9-stackless.msi` : http://www.stackless.com/binaries/python-2.7.9150-stackless.msi
 .. _`python-2.7.9.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.9150.amd64-stackless.msi
-
-.. _disinterest.org : http://www.disinterest.org/resource/stackless/
-.. _`archived downloads` : /wiki/Archives
 
 .. _`stackless-python-2.7.6-docs-html.zip`: http://www.stackless.com/binaries/doc/stackless-python-2.7.6-docs-html.zip
 .. _`stackless-python-2.7.6-docs-html.tar.bz2`: http://www.stackless.com/binaries/doc/stackless-python-2.7.6-docs-html.tar.bz2

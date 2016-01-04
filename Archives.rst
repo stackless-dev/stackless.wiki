@@ -6,7 +6,7 @@ Source Code
 ===========
 
 If for some reason, you are not able to obtain the source code from the
-`Mercurial`:trac: repository or the old `Subversion`:trac: repository,
+`Mercurial <Mercurial>`_ repository,
 you can download it directly from here:
 
   - Python 3.4.2: `stackless-342-export.tar.xz`_ (13.7 MB) (md5_ 15c82e4d8634552e9d7a3fe617ca6075)
@@ -81,10 +81,8 @@ Unix and Linux users
 --------------------
 
 Binaries are not provided for any of the various versions of Linux or Unix
-or for any platforms they may be running on. Please use the the
-`Mercurial`:trac: repository or the old `Subversion`:trac: repository
-to compile your own copy of Stackless Python. The directory structure follows
-that of the main Python repository.
+or for any platforms they may be running on. Please use the the source code
+to compile your own copy of Stackless Python.
 
 Mac OS X users
 --------------
@@ -107,11 +105,14 @@ Mac OS X users
 Microsoft Windows users
 -----------------------
 
-If you do not wish to compile Stackless Python yourself, we provide
+If you do not wish to compile Stackless Python yourself, we used to provide
 two ways in which you can install a precompiled version. The most
-straightforward way is using one of the provided installers, while
-the less straightforward way is converting an existing Python
+straightforward and recommended way is using one of the provided MSI-installers, while
+the less straightforward (and nowadays deprecated) way is converting an existing Python
 installation into a Stackless one.
+
+Please note: installers released before commit a4d6f9bb4ec103 (before 2.7.7 or 3.3.5) used the same product code
+as regular C-Python. Therefore you can't install them alongside regular C-Python.
 
 Installers
 ~~~~~~~~~~
@@ -163,13 +164,13 @@ If you are downloading one of these binary snapshots, you are
 intending to create a Stackless Python installation through
 modifying a `standard Python installation`_. You may do so in this way:
 
-  1. Download a standard Python installer.
+  1. Download a standard C-Python installer.
 
   2. Download the binary snapshots from those which are listed below,
-     which has the same version as the standard Python installer
+     which has the same version as the standard C-Python installer
      you downloaded.
 
-  3. Run the standard Python installer.
+  3. Run the standard C-Python installer.
 
   4. Extract the binary snapshot archive into the installed Python
      director:
@@ -194,8 +195,8 @@ modifying a `standard Python installation`_. You may do so in this way:
      - Python 2.5: `stackless-python-25.zip`_ (2.3 MB)(md5_ 370087d8c4d3e883c1135077d85644ae)
      - Python 2.4.4: `stackless-python-244.zip`_ (2.1 MB) (md5_ 4e482f479870d7f83eeb858282b13e29)
 
-Microsoft Windows users - Earlier versions of Python
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Microsoft Windows users - Earlier versions of Stackless-Python
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Complete installations of Stackless Python are not provided.
 Instead the dlls that comprise the Python runtime with the

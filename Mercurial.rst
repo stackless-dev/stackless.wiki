@@ -22,20 +22,20 @@ Stackless 3.3:
   hg clone https://bitbucket.org/stackless-dev/stackless
   hg update v3.3.5-slp
 
+As a general rule, Stackless uses the same Mercurial tags as regular C-Python, but with a trailing ``-slp``.
+
 
 Older Released Versions
 =======================
 
 Older versions can be retrieved from the
-`Subversion`:trac: repository.
+`Subversion <Subversion>`_ repository.
 
 
 In Case Of Problems
 ======================
 
-If you are unable to access the mercurial repository
+If you are unable to access the Mercurial repository
 because of a firewall or other related networking
 problems, you should be able to download tarballs
-of the source code from the `download page`_.
-
-.. _`download page`: /wiki/Download
+of the source code from the `download page <Download>`_.
