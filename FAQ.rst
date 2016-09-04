@@ -86,6 +86,15 @@ Islab.org had a collection of stackless related material. The site
 doesn't exist any longer, but the `Internet Archive Wayback Machine`_ has
 a `copy <https://web.archive.org/web/20140529101104/http://islab.org/stackless/>`_.
 
+Grant Olson’s tutorial `Introduction to Concurrent Programming 
+with Stackless Python <http://www.grant-olson.net/projects/introduction-to-stackless-python.html>`_
+is for Stackless Python 2.4 but still worth reading.
+
+Kristján Valur Jónsson not only contributed much to Stackless. He also
+wrote some great articles: `What is Stackless <https://cosmicpercolator.com/2016/02/02/what-is-stackless/>`_
+and `What became of Stackless <https://www.reddit.com/r/Python/comments/3rhy8o/what_became_of_stackless/cwu1sm3>`_.
+
+
 .. [*] A prominent example of a previously unusable extension, that is now usable, is
    `PyQT <http://www.riverbankcomputing.co.uk/software/pyqt/intro>`_, which
    is based on an unfriendly package named `SIP <http://www.riverbankcomputing.co.uk/software/sip/intro SIP>`_. Read
