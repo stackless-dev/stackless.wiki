@@ -88,8 +88,8 @@ for information on how to use Stackless:
 Please feel free to email the `mailing list`_ with any
 questions you may have or to ask in the `IRC <IRC>`_ room.
 
-Very old documentation can also be found on the
-`original Stackless site`_.
+Very old and outdated documentation can also be found on the
+`original Stackless site`_ and in the paper `Continuations and Stackless Python <http://www.stackless.com/spcpaper.htm>`_.
 
 Stackless Development
 =====================
