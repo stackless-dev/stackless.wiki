@@ -16,7 +16,6 @@ Checklist
 #. Update Stackless/changelog.txt: add the release date, add missing changes.
 #. Tag the release.
 #. Push to bitbucket.
-#. Push the branch to hg.python.org.  *This step should be obsoleted when the bitbucket repo goes public.*
 #. Generate a tarball using Anselm's zip archive generation script in ``stackless/Stackless/Tools/create_source_archive.sh``. See below for details.
 #. Upload to stackless.com/binaries/.
 #. Find someone to generate the 32 & 64 bit msi installers. Anselm can do that.
