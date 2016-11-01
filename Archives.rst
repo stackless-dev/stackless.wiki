@@ -240,7 +240,7 @@ These binary snapshots are the frozen stable status for Python 2.2:
   - `python2.2.dll for Win32 release`_ (md5_ ea080b763175cf69e480ea139b00eddd)
   - `python2.2.dll for Win32 debug`_ (md5_ 4b7d7f97e4bb8c4a60f56503ed5a4b8d)
 
-.. _md5: /wiki/MD5
+.. _md5: https://en.wikipedia.org/wiki/MD5
 .. _`stackless-342-export.tar.xz`: http://www.stackless.com/binaries/stackless-342-export.tar.xz
 .. _`stackless-336-export.tar.xz`: http://www.stackless.com/binaries/stackless-336-export.tar.xz
 .. _`stackless-335-export.tar.bz2`: http://www.stackless.com/binaries/stackless-335-export.tar.bz2
