@@ -66,7 +66,7 @@ Getting started
 Downloads
 ---------
 
-Our `download page. <Download>`_ provides released source archives
+Our `download page <Download>`_ provides released source archives
 and a few pre-compiled installers [*]_. Alternatively you fetch the latest
 source from this `Mercurial <Mercurial>`_ repository.
 
