@@ -14,7 +14,7 @@ repository, you can download it directly from here:
 - Python 3.3.6: `stackless-336-export.tar.xz`_ (11.7 MB) (md5_ 500160803d65cf79fb7eb95fa3dea634)
 - Python 3.2.5: `stackless-325-export.tar.bz2`_ (11.2 MB) (md5_ 39eebb5701ca0afd0f73507fbfeda7fb)
 - Python 3.2.5: `stackless-325-export.tar.xz`_ (9.0 MB) (md5_ 0a394b54ac8c5ba0406d24f9fe3b554c)
-- Python 2.7.9: `stackless-279-export.tar.xz`_ (11.7 MB) (md5_ 35307558796389aa51d96b0bc83f6f6f)
+- Python 2.7.12: `stackless-2712-export.tar.xz`_ (12.0 MB) (md5_ c610611b39ee374ae36e891c5c739f39)
 
 
 Binaries
@@ -73,8 +73,10 @@ Installers
 
   - Python 3.3.6: `python-3.3.6-stackless.msi`_ (21.1 MB) (md5_ 41b1dba020023ed9e8e17e7d4ecd36f8)
   - Python 3.3.6.amd64: `python-3.3.6.amd64-stackless.msi`_ (21.7 MB) (md5_ 035614d81ff2427af84e0dc52624d506)
-  - Python 2.7.9: `python-2.7.9-stackless.msi`_ (18.7 MB) (md5_ 2ce4dcd6d4b22623d98b6e248eda60bc)
-  - Python 2.7.9 amd64: `python-2.7.9.amd64-stackless.msi`_ (19.1 MB) (md5_ 74dc63c3eefbe2b87dedcf5c58338ee2)
+  - Python 2.7.12: `python-2.7.12-stackless.msi`_ (19.0 MB) (md5_ b0d26591b11d70b71f16f354fc5bf011)
+  - Python 2.7.12 amd64: `python-2.7.12.amd64-stackless.msi`_ (19.0 MB) (md5_ 91e66911d35aeebb378e81e24b3bcc79)
+  - Python 2.7.12: `python-2.7.12-pdb-stackless.zip`_ (22.8 MB) (md5_ 37c7fb1cc13387bb9585507cb5cff30b)
+  - Python 2.7.12 amd64: `python-2.7.12.amd64-pdb-stackless.zip`_ (21.5 MB) (md5_ b1417a904123bd1481d40457c87e6f74)
 
 .. note::
    Until Feb 21th 2015 broken MSI installers for Stackless 2.7.9 were available for
@@ -129,7 +131,7 @@ Downloads for older versions of Stackless Python can be found on the `archived d
 .. _`stackless-336-export.tar.xz`: http://www.stackless.com/binaries/stackless-336-export.tar.xz
 .. _`stackless-325-export.tar.bz2`: http://www.stackless.com/binaries/stackless-325-export.tar.bz2
 .. _`stackless-325-export.tar.xz`: http://www.stackless.com/binaries/stackless-325-export.tar.xz
-.. _`stackless-279-export.tar.xz`: http://www.stackless.com/binaries/stackless-279-export.tar.xz
+.. _`stackless-2712-export.tar.xz`: http://www.stackless.com/binaries/stackless-2712-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
 .. _`stackless3.2_3.2.2-2_amd64.deb`: http://www.stackless.com/binaries/stackless3.2_3.2.2-2_amd64.deb
 .. _`stackless2.7_2.7.6-1_amd64.deb`: http://www.stackless.com/binaries/stackless2.7_2.7.6-1_amd64.deb
@@ -143,8 +145,10 @@ Downloads for older versions of Stackless Python can be found on the `archived d
 
 .. _`python-3.3.6.amd64-stackless.msi` : http://www.stackless.com/binaries/python-3.3.6150.amd64-stackless.msi
 .. _`python-3.3.6-stackless.msi` : http://www.stackless.com/binaries/python-3.3.6150-stackless.msi
-.. _`python-2.7.9-stackless.msi` : http://www.stackless.com/binaries/python-2.7.9150-stackless.msi
-.. _`python-2.7.9.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.9150.amd64-stackless.msi
+.. _`python-2.7.12-stackless.msi` : http://www.stackless.com/binaries/python-2.7.12150-stackless.msi
+.. _`python-2.7.12.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.12150.amd64-stackless.msi
+.. _`python-2.7.12-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.12150-pdb-stackless.zip
+.. _`python-2.7.12.amd64-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.12150.amd64-pdb-stackless.zip
 
 .. _`stackless-python-2.7.6-docs-html.zip`: http://www.stackless.com/binaries/doc/stackless-python-2.7.6-docs-html.zip
 .. _`stackless-python-2.7.6-docs-html.tar.bz2`: http://www.stackless.com/binaries/doc/stackless-python-2.7.6-docs-html.tar.bz2
