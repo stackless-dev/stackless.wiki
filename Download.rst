@@ -2,6 +2,7 @@
 Downloads
 =========
 
+Downloads for older versions of Stackless Python can be found on the `archived downloads <Archives>`_ page.
 
 Source Code
 ===========
@@ -23,18 +24,6 @@ Binaries
 Unix and Linux users
 --------------------
 
-Debian
-~~~~~~
-
-The following GNU/Debian 7.2 64-bit packages (/opt is installation root) are provided by a third party and are mirrored (from `packstack.org`_):
-
-- Python 3.2.2: `stackless3.2_3.2.2-2_amd64.deb`_ (27.0 MB) (md5_ 602380871d2106343ea18853f400ea0f)
-- Python 2.7.6: `stackless2.7_2.7.6-1_amd64.deb`_ (28.0 MB) (md5_ 38ab74606a144015e85d06630ce51e76)
-- Python 2.6.5: `stackless2.6_2.6.5-1_amd64.deb`_ (22.5 MB) (md5_ c3822ced652fce309a4ef82a8e5d037a)
-
-Other variants
-~~~~~~~~~~~~~~
-
 Please use the source code to compile
 your own copy of Stackless Python.
 
@@ -43,20 +32,12 @@ supports, you may be able to make use of the
 PyPI `stackless-python <https://pypi.python.org/pypi/stackless-python>`_ installer.
 See below for details.
 
-Alternatively, for the versions of Stackless which it
-supports, you may be able to make use of the StaticPython_
-project. StaticPython is a custom distribution of both
-Python and Stackless Python statically linked for 32-bit
-Linux, so it makes it possible to try the supported versions
-of either without actually installing them.
-
 Mac OS X users
 --------------
 
   - Python 3.4.2: `stackless-3.4.2-macosx10.8-2015-02-15.dmg`_ (20.2 MB) (md5_ 769ee269e7df0eafb06afdd60391920a)
   - Python 3.3.5: `stackless-3.3.5-macosx10.7-2014-07-28.dmg`_ (20.2 MB) (md5_ 0f314de9caf43fc28316ec0e943f0c4c)
   - Python 2.7.9: `stackless-2.7.9-macosx10.7-2015-02-08.dmg`_ (22.1 MB) (md5_ 340e5a6a0dc3a22fb0860f37f5c5365f)
-  - Python 2.6.5: `stackless-2.6.5-macosx10.5-2010-03-24.dmg`_ (17.9 MB) (md5_ c2f1475d4b43c3727dda5a02da68093c)
 
 These installers replace your existing Python installation.  Note that Stackless should work exactly like standard Python, if the Stackless functionality is not used.
 
@@ -75,16 +56,11 @@ Installers
   - Python 3.3.6.amd64: `python-3.3.6.amd64-stackless.msi`_ (21.7 MB) (md5_ 035614d81ff2427af84e0dc52624d506)
   - Python 2.7.12: `python-2.7.12-stackless.msi`_ (19.0 MB) (md5_ b0d26591b11d70b71f16f354fc5bf011)
   - Python 2.7.12 amd64: `python-2.7.12.amd64-stackless.msi`_ (19.0 MB) (md5_ 91e66911d35aeebb378e81e24b3bcc79)
+
+Debug Files
   - Python 2.7.12: `python-2.7.12-pdb-stackless.zip`_ (22.8 MB) (md5_ 37c7fb1cc13387bb9585507cb5cff30b)
   - Python 2.7.12 amd64: `python-2.7.12.amd64-pdb-stackless.zip`_ (21.5 MB) (md5_ b1417a904123bd1481d40457c87e6f74)
 
-.. note::
-   Until Feb 21th 2015 broken MSI installers for Stackless 2.7.9 were available for
-   download. These installers used the same product UUID as the regular C-Python installer and might harm
-   an existing C-Python 2.7 installation. The broken files are
-   python-2.7.9150-stackless.msi (19566592 bytes, md5_ 8324cef195db0293223a00692fd6abc6) and
-   python-2.7.9150.amd64-stackless.msi (20107264 bytes, md5_ 5f63cc791aca1037c190f7d0af9d03a9).
-   See `issue 74 <https://bitbucket.org/stackless-dev/stackless/issue/74>`_ for further details.
 
 PyPI Installer
 --------------
@@ -108,23 +84,6 @@ or::
    > easy_install stackless-python
 
 
-Documentation
-==============
-
-========== ================================================ ============ ===================================
- Format	                          File	                       Size     	          MD5 Checksum
-========== ================================================ ============ ===================================
-  html	        stackless-python-2.7.6-docs-html.zip_	      6.7 Mb	  6f1ea08e9bdfe0b4c11d9655d04e0b17
-  html	        stackless-python-2.7.6-docs-html.tar.bz2_     4.3 Mb      6e85595b21ee1e6157e18458c4d32773
-  chm	                   python322sl.chm_	                  5.6 Mb      1800da9dd1f0f522817efde6ed9784f9
-  chm	                   python279sl.chm_	                  5.9 Mb      8ec553b89b283909ef7b375dcbdd8911
-========== ================================================ ============ ===================================
-
-
-Archived Downloads
-==================
-
-Downloads for older versions of Stackless Python can be found on the `archived downloads <Archives>`_ page.
 
 .. _md5: MD5
 .. _`stackless-342-export.tar.xz`: http://www.stackless.com/binaries/stackless-342-export.tar.xz
@@ -133,15 +92,9 @@ Downloads for older versions of Stackless Python can be found on the `archived d
 .. _`stackless-325-export.tar.xz`: http://www.stackless.com/binaries/stackless-325-export.tar.xz
 .. _`stackless-2712-export.tar.xz`: http://www.stackless.com/binaries/stackless-2712-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
-.. _`stackless3.2_3.2.2-2_amd64.deb`: http://www.stackless.com/binaries/stackless3.2_3.2.2-2_amd64.deb
-.. _`stackless2.7_2.7.6-1_amd64.deb`: http://www.stackless.com/binaries/stackless2.7_2.7.6-1_amd64.deb
-.. _`stackless2.6_2.6.5-1_amd64.deb`: http://www.stackless.com/binaries/stackless2.6_2.6.5-1_amd64.deb
-.. _StaticPython : https://github.com/pts/staticpython
 .. _`stackless-3.4.2-macosx10.8-2015-02-15.dmg` : http://www.stackless.com/binaries/stackless-3.4.2-macosx10.8-2015-02-15.dmg
 .. _`stackless-3.3.5-macosx10.7-2014-07-28.dmg` : http://www.stackless.com/binaries/stackless-3.3.5-macosx10.7-2014-07-28.dmg
-.. _`stackless-2.7.8-macosx10.9-2014-07-12.dmg` : http://www.stackless.com/binaries/stackless-2.7.8-macosx10.9-2014-07-12.dmg
 .. _`stackless-2.7.9-macosx10.7-2015-02-08.dmg` : http://www.stackless.com/binaries/stackless-2.7.9-macosx10.7-2015-02-08.dmg
-.. _`stackless-2.6.5-macosx10.5-2010-03-24.dmg`: http://www.stackless.com/binaries/stackless-2.6.5-macosx10.5-2010-03-24.dmg
 
 .. _`python-3.3.6.amd64-stackless.msi` : http://www.stackless.com/binaries/python-3.3.6150.amd64-stackless.msi
 .. _`python-3.3.6-stackless.msi` : http://www.stackless.com/binaries/python-3.3.6150-stackless.msi
@@ -150,7 +103,3 @@ Downloads for older versions of Stackless Python can be found on the `archived d
 .. _`python-2.7.12-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.12150-pdb-stackless.zip
 .. _`python-2.7.12.amd64-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.12150.amd64-pdb-stackless.zip
 
-.. _`stackless-python-2.7.6-docs-html.zip`: http://www.stackless.com/binaries/doc/stackless-python-2.7.6-docs-html.zip
-.. _`stackless-python-2.7.6-docs-html.tar.bz2`: http://www.stackless.com/binaries/doc/stackless-python-2.7.6-docs-html.tar.bz2
-.. _`python322sl.chm`: http://www.stackless.com/binaries/doc/python322sl.chm
-.. _`python279sl.chm`: http://www.stackless.com/binaries/doc/python279sl.chm
