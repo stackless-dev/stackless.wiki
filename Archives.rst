@@ -133,7 +133,9 @@ Installers
   - Python 3.0.1: `python-3.0.1-stackless.msi`_ (12.9 MB) (md5_ 7c470d426fa3651d8199dda2a19f7142)
   - Python 3.0: `python-3.0-stackless.msi`_ (12.6 MB) (md5_ 093daebedd49590aa678dbd28fa7093f)
   - Python 2.7.12: `python-2.7.12-stackless.msi`_ (19.0 MB) (md5_ b0d26591b11d70b71f16f354fc5bf011)
-  - Python 2.7.12 amd64: `python-2.7.12.amd64-stackless.msi`_ (19.1 MB) (md5_ 74dc63c3eefbe2b87dedcf5c58338ee2)
+  - Python 2.7.12 amd64: `python-2.7.12.amd64-stackless.msi`_ (19.0 MB) (md5_ 91e66911d35aeebb378e81e24b3bcc79)
+  - Python 2.7.12: `python-2.7.12-pdb-stackless.zip`_ (22.8 MB) (md5_ 37c7fb1cc13387bb9585507cb5cff30b)
+  - Python 2.7.12 amd64: `python-2.7.12.amd64-pdb-stackless.zip`_ (21.5 MB) (md5_ b1417a904123bd1481d40457c87e6f74)
   - Python 2.7.9: `python-2.7.9-stackless.msi`_ (18.7 MB) (md5_ 2ce4dcd6d4b22623d98b6e248eda60bc)
   - Python 2.7.9 amd64: `python-2.7.9.amd64-stackless.msi`_ (19.1 MB) (md5_ 74dc63c3eefbe2b87dedcf5c58338ee2)
   - Python 2.7.8: `python-2.7.8-stackless.msi`_ (17.1 MB) (md5_ 38d6697de8fcbcebd601b2970001610d)
@@ -329,6 +331,8 @@ These binary snapshots are the frozen stable status for Python 2.2:
 .. _`python-3.0-stackless.msi`: http://www.stackless.com/binaries/python-3.0-stackless.msi
 .. _`python-2.7.12-stackless.msi` : http://www.stackless.com/binaries/python-2.7.12150-stackless.msi
 .. _`python-2.7.12.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.12150.amd64-stackless.msi
+.. _`python-2.7.12-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.12150-pdb-stackless.zip
+.. _`python-2.7.12.amd64-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.12150.amd64-pdb-stackless.zip
 .. _`python-2.7.9-stackless.msi` : http://www.stackless.com/binaries/python-2.7.9150-stackless.msi
 .. _`python-2.7.9.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.9150.amd64-stackless.msi
 .. _`python-2.7.8-stackless.msi` : http://www.stackless.com/binaries/python-2.7.8150-stackless.msi
