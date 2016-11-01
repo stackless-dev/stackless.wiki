@@ -24,6 +24,7 @@ you can download it directly from here:
   - Python 3.1: `stackless-31-export.tar.bz2`_ (9.8 MB) (md5_ 6aefb63fd1e7b59d31f2d84bf25652df)
   - Python 3.0.1: `stackless-301-export.tar.bz2`_ (9.4 MB) (md5_ 50dfc94a4f9a90c31e5d35b334561718)
   - Python 3.0: `stackless-30-export.tar.bz2`_ (9.1 MB) (md5_ a09bb0b5470bac15121ce3dbeb14c324)
+  - Python 2.7.12: `stackless-2712-export.tar.xz`_ (12.0 MB) (md5_ c610611b39ee374ae36e891c5c739f39)
   - Python 2.7.11: `stackless-2711-export.tar.xz`_ (11.9 MB) (md5_ d5229693498a4ccc0b3245f7bf8e2b09)
   - Python 2.7.10: `stackless-2710-export.tar.xz`_ (11.8 MB) (md5_ 8af1318f95965138de51e290a509dc3d)
   - Python 2.7.9: `stackless-279-export.tar.xz`_ (11.7 MB) (md5_ 35307558796389aa51d96b0bc83f6f6f)
@@ -131,6 +132,8 @@ Installers
   - Python 3.1: `python-3.1-stackless.msi`_ (13.2 MB) (md5_ 4be372950a788d1190799e4a8c6409ef)
   - Python 3.0.1: `python-3.0.1-stackless.msi`_ (12.9 MB) (md5_ 7c470d426fa3651d8199dda2a19f7142)
   - Python 3.0: `python-3.0-stackless.msi`_ (12.6 MB) (md5_ 093daebedd49590aa678dbd28fa7093f)
+  - Python 2.7.12: `python-2.7.12-stackless.msi`_ (19.0 MB) (md5_ b0d26591b11d70b71f16f354fc5bf011)
+  - Python 2.7.12 amd64: `python-2.7.12.amd64-stackless.msi`_ (19.1 MB) (md5_ 74dc63c3eefbe2b87dedcf5c58338ee2)
   - Python 2.7.9: `python-2.7.9-stackless.msi`_ (18.7 MB) (md5_ 2ce4dcd6d4b22623d98b6e248eda60bc)
   - Python 2.7.9 amd64: `python-2.7.9.amd64-stackless.msi`_ (19.1 MB) (md5_ 74dc63c3eefbe2b87dedcf5c58338ee2)
   - Python 2.7.8: `python-2.7.8-stackless.msi`_ (17.1 MB) (md5_ 38d6697de8fcbcebd601b2970001610d)
@@ -251,6 +254,7 @@ These binary snapshots are the frozen stable status for Python 2.2:
 .. _`stackless-31-export.tar.bz2`: http://www.stackless.com/binaries/stackless-31-export.tar.bz2
 .. _`stackless-301-export.tar.bz2`: http://www.stackless.com/binaries/stackless-301-export.tar.bz2
 .. _`stackless-30-export.tar.bz2`: http://www.stackless.com/binaries/stackless-30-export.tar.bz2
+.. _`stackless-2712-export.tar.xz`: http://www.stackless.com/binaries/stackless-2712-export.tar.xz
 .. _`stackless-2711-export.tar.xz`: http://www.stackless.com/binaries/stackless-2711-export.tar.xz
 .. _`stackless-2710-export.tar.xz`: http://www.stackless.com/binaries/stackless-2710-export.tar.xz
 .. _`stackless-279-export.tar.xz`: http://www.stackless.com/binaries/stackless-279-export.tar.xz
@@ -323,6 +327,8 @@ These binary snapshots are the frozen stable status for Python 2.2:
 .. _`python-3.1-stackless.msi`: http://www.stackless.com/binaries/python-3.1-stackless.msi
 .. _`python-3.0.1-stackless.msi`: http://www.stackless.com/binaries/python-3.0.1-stackless.msi
 .. _`python-3.0-stackless.msi`: http://www.stackless.com/binaries/python-3.0-stackless.msi
+.. _`python-2.7.12-stackless.msi` : http://www.stackless.com/binaries/python-2.7.12150-stackless.msi
+.. _`python-2.7.12.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.12150.amd64-stackless.msi
 .. _`python-2.7.9-stackless.msi` : http://www.stackless.com/binaries/python-2.7.9150-stackless.msi
 .. _`python-2.7.9.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.9150.amd64-stackless.msi
 .. _`python-2.7.8-stackless.msi` : http://www.stackless.com/binaries/python-2.7.8150-stackless.msi
