@@ -6,7 +6,7 @@ About Stackless
    loss of the trac database. Since then www.stackless.com was down.
 
    Because the current development activities have been moved to Bitbucket, Christian Tismer and I decided
-   not rebuild the trac-installation on www.stackless.com. Instead we will use this wiki.
+   not to rebuild the trac-installation on www.stackless.com. Instead we will use this wiki.
    Fortunately www.archive.org has a recent copy of stackless, even including most sources.
    I extracted all relevant files from www.archive.org and made them available as
    https://bitbucket.org/stackless-dev/stackless/downloads/pre2016_stackless.com_from_archive.org.tar.bz2
@@ -37,7 +37,7 @@ For all the convenience gained through using Stackless,
 there is really only a minimal amount of functionality
 exposed through the stackless module. You can get
 more familiar with these aspects by reading the
-nformation provided in the following pages:
+information provided in the following pages:
 
   - `Microthreads <Tasklets>`_: tasklets wrap functions allowing
     them to be launched as microthreads.
@@ -63,15 +63,15 @@ Further reading material
 Getting started
 ===============
 
-Installation
-------------
+Downloads
+---------
 
 Our `download page. <Download>`_ provides released source archives
 and a few pre-compiled installers [*]_. Alternatively you fetch the latest
 source from this `Mercurial <Mercurial>`_ repository.
 
 If you need to compile your own copy from source, simply follow the instructions
-in the README file of the source code. The installation process dosn't differ
+in the README file of the source code. The installation process doesn't differ
 from regular C-Python.
 
 Learning to use Stackless
