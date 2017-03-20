@@ -7,12 +7,42 @@ This page is intended to document the release process of Stackless Python.
 Checklist
 =========
 
-#. Run the Python standard library unit tests with CPython to get a base line.
-#. Compile with STACKLESS_OFF, run Python standard library unit tests.
-#. Compile with STACKLESS.
-#. Run the Python standard library unit tests with debug and regular builds.
-#. Run the Stackless Python unit tests with debug and regular builds.
-#. If compiling and running on Windows, repeat on Linux.
+Linux Tests
+-----------
+
+#. Compile CPython as regular build and as debug build.
+#. Run the Python standard library unit tests with CPython (regular) to get a base line.
+#. Compile with STACKLESS_OFF, run Python standard library unit tests. 
+   The test result must be identical to the base line.
+#. Compile with STACKLESS without thread support and run the test suites.
+   There must not be any failure in the Stackless test suite. Failures in the
+   Python test suite must be identical to regular CPython. 
+#. Compile a debug build with STACKLESS and with thread support and run the test suites.
+#. Rerun the test suites with option '-R:'. Takes a lot of time. You must not get failures in
+   the Stackless test suite. Failures in the
+   Python test suite must be identical to regular CPython. 
+#. Compile a regular build with STACKLESS and with thread support and run the test suites.
+   You must not get failures in the Stackless test suite. Failures in the
+   Python test suite must be identical to regular CPython. 
+
+Windows 32bit, Windows 64bit and OSX Tests
+------------------------------------------
+
+#. Compile CPython as regular build and as debug build.
+#. Run the Python standard library unit tests with CPython (regular) to get a base line.
+#. Compile with STACKLESS_OFF, run Python standard library unit tests. 
+   The test result must be identical to the base line.
+#. Compile a debug build with STACKLESS and with thread support and run the test suites.
+#. Rerun the test suites with option '-R:'. Takes a lot of time. You must not get failures in
+   the Stackless test suite. Failures in the
+   Python test suite must be identical to regular CPython. 
+#. Compile a regular build with STACKLESS and with thread support and run the test suites.
+   You must not get failures in the Stackless test suite. Failures in the
+   Python test suite must be identical to regular CPython. 
+
+Prepare the release
+-------------------
+
 #. Update Stackless/changelog.txt: add the release date, add missing changes.
 #. Tag the release.
 #. Push to bitbucket.
@@ -21,6 +51,7 @@ Checklist
 #. Find someone to generate the 32 & 64 bit msi installers. Anselm can do that.
 #. Find someone to generate the MacOS installer.  Do not block on this step if not possible.
 #. Announce: update the `download page <Download>`_ and `archived downloads page <Archives>`_.
+
 
 
 Details
