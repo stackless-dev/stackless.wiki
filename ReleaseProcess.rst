@@ -30,6 +30,9 @@ Windows 32bit, Windows 64bit and OSX Tests
 
 #. Compile CPython as regular build and as debug build.
 #. Run the Python standard library unit tests with CPython (regular) to get a base line.
+   (Windows: Python compiled with Visual Studio 2015, debug builds only: I observed assert violations
+   in the C-runtime library related to invalid file descriptors. This makes it impractical
+   to run the CPython test suite with a Python debug build.)
 #. Compile with STACKLESS_OFF, run Python standard library unit tests. 
    The test result must be identical to the base line.
 #. Compile a debug build with STACKLESS and with thread support and run the test suites.
