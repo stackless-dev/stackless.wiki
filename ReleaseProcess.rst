@@ -78,3 +78,24 @@ This requires not only to touch generated files prior to packaging but also to c
 of archive members.
 
 Use the script `stackless/Stackless/Tools/create_source_archive.sh <https://bitbucket.org/stackless-dev/stackless/src/9f2a496e6ba2cf9680e357451a8d75821d0ebb72/Stackless/Tools/create_source_archive.sh?at=2.7-slp>`_ to create a source archive.
+
+How to Compile for Windows X64
+------------------------------
+The general rule is to follow the documentation. But there are a few obstacles.
+
+#. After fetching *openssl* the modules ssl and hashlib fail to build. 
+
+   Solution: ``del externals\openssl-*\ms\nt64.mak`` and restart the build.
+
+#. The debug build fails, because the debug C-runtime *msvcrXXd.dll* is missing.
+   (Could happen for 32bit builds too, but is less likely).
+
+   Solution: install the appropriate assembly or copy the lib and the manifest into the directory with the
+   python executable.
+
+#. The build with STACKLESS_OFF fails, because the assembly file *Stackless\\platf\\switch_x64_masm.asm* refers
+   undefined symbols.
+
+   Solution: remove the content of the file *Stackless\\platf\\switch_x64_masm.asm* except for the final ``END``
+   statement. (This assembly file does not get processed by CPP. Therefore the CPP macro STACKLESS_OFF does not
+   affect the assembler.)
