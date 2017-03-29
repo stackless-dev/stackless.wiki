@@ -15,7 +15,7 @@ repository, you can download it directly from here:
 - Python 3.3.6: `stackless-336-export.tar.xz`_ (11.7 MB) (md5_ 500160803d65cf79fb7eb95fa3dea634)
 - Python 3.2.5: `stackless-325-export.tar.bz2`_ (11.2 MB) (md5_ 39eebb5701ca0afd0f73507fbfeda7fb)
 - Python 3.2.5: `stackless-325-export.tar.xz`_ (9.0 MB) (md5_ 0a394b54ac8c5ba0406d24f9fe3b554c)
-- Python 2.7.12: `stackless-2712-export.tar.xz`_ (12.0 MB) (md5_ c610611b39ee374ae36e891c5c739f39)
+- Python 2.7.13: `stackless-2713-export.tar.xz`_ (12.1 MB) (md5_ d05ce87ad8c831ae70629197cdee0965)
 
 
 Binaries
@@ -90,7 +90,7 @@ or::
 .. _`stackless-336-export.tar.xz`: http://www.stackless.com/binaries/stackless-336-export.tar.xz
 .. _`stackless-325-export.tar.bz2`: http://www.stackless.com/binaries/stackless-325-export.tar.bz2
 .. _`stackless-325-export.tar.xz`: http://www.stackless.com/binaries/stackless-325-export.tar.xz
-.. _`stackless-2712-export.tar.xz`: http://www.stackless.com/binaries/stackless-2712-export.tar.xz
+.. _`stackless-2713-export.tar.xz`: http://www.stackless.com/binaries/stackless-2713-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
 .. _`stackless-3.4.2-macosx10.8-2015-02-15.dmg` : http://www.stackless.com/binaries/stackless-3.4.2-macosx10.8-2015-02-15.dmg
 .. _`stackless-3.3.5-macosx10.7-2014-07-28.dmg` : http://www.stackless.com/binaries/stackless-3.3.5-macosx10.7-2014-07-28.dmg
@@ -102,4 +102,3 @@ or::
 .. _`python-2.7.12.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.12150.amd64-stackless.msi
 .. _`python-2.7.12-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.12150-pdb-stackless.zip
 .. _`python-2.7.12.amd64-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.12150.amd64-pdb-stackless.zip
-
