@@ -80,7 +80,7 @@ Learning to use Stackless
 There are currently five main places that you can look
 for information on how to use Stackless:
 
-  - The documentation: `2.7.9 <http://stackless.readthedocs.org/en/v2.7.9-slp/>`_, `3.2.5 <http://stackless.readthedocs.org/en/v3.2.5-slp/>`_, `3.3.5 <http://stackless.readthedocs.org/en/v3.3.5-slp/>`_, `latest <https://stackless.readthedocs.org/>`_
+  - The documentation: `2.7.13 <http://stackless.readthedocs.org/en/v2.7.13-slp/>`_, `3.2.5 <http://stackless.readthedocs.org/en/v3.2.5-slp/>`_, `3.3.5 <http://stackless.readthedocs.org/en/v3.3.5-slp/>`_, `3.4.3 <http://stackless.readthedocs.io/en/3.4-slp/>`_
   - The tutorial "`Introduction to Concurrent Programming with Stackless Python`_",
     written by Grant Olson. [*]_
   - The mailing list archives_.
