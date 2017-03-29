@@ -257,6 +257,7 @@ These binary snapshots are the frozen stable status for Python 2.2:
 .. _`stackless-31-export.tar.bz2`: http://www.stackless.com/binaries/stackless-31-export.tar.bz2
 .. _`stackless-301-export.tar.bz2`: http://www.stackless.com/binaries/stackless-301-export.tar.bz2
 .. _`stackless-30-export.tar.bz2`: http://www.stackless.com/binaries/stackless-30-export.tar.bz2
+.. _`stackless-2713-export.tar.xz`: http://www.stackless.com/binaries/stackless-2713-export.tar.xz
 .. _`stackless-2712-export.tar.xz`: http://www.stackless.com/binaries/stackless-2712-export.tar.xz
 .. _`stackless-2711-export.tar.xz`: http://www.stackless.com/binaries/stackless-2711-export.tar.xz
 .. _`stackless-2710-export.tar.xz`: http://www.stackless.com/binaries/stackless-2710-export.tar.xz
