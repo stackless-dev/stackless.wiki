@@ -54,13 +54,12 @@ Installers
 
   - Python 3.3.6: `python-3.3.6-stackless.msi`_ (21.1 MB) (md5_ 41b1dba020023ed9e8e17e7d4ecd36f8)
   - Python 3.3.6.amd64: `python-3.3.6.amd64-stackless.msi`_ (21.7 MB) (md5_ 035614d81ff2427af84e0dc52624d506)
-  - Python 2.7.12: `python-2.7.12-stackless.msi`_ (19.0 MB) (md5_ b0d26591b11d70b71f16f354fc5bf011)
-  - Python 2.7.12 amd64: `python-2.7.12.amd64-stackless.msi`_ (19.0 MB) (md5_ 91e66911d35aeebb378e81e24b3bcc79)
+  - Python 2.7.13: `python-2.7.13-stackless.msi`_ (19.5 MB) (md5_ c7b51455c2a60a663487005353a7682f)
+  - Python 2.7.13 amd64: `python-2.7.13.amd64-stackless.msi`_ (19.4 MB) (md5_ 76b9eca03735ae778b0f49af7db38fb2)
 
 Debug Files
-  - Python 2.7.12: `python-2.7.12-pdb-stackless.zip`_ (22.8 MB) (md5_ 37c7fb1cc13387bb9585507cb5cff30b)
-  - Python 2.7.12 amd64: `python-2.7.12.amd64-pdb-stackless.zip`_ (21.5 MB) (md5_ b1417a904123bd1481d40457c87e6f74)
-
+  - Python 2.7.13: `python-2.7.13-pdb-stackless.zip`_ (22.8 MB) (md5_ e73a3591429a1d814083b30f52041765)
+  - Python 2.7.13 amd64: `python-2.7.13.amd64-pdb-stackless.zip`_ (21.5 MB) (md5_ 21f407f764a9e6becb3ab4196d71be4f)
 
 PyPI Installer
 --------------
@@ -98,7 +97,7 @@ or::
 
 .. _`python-3.3.6.amd64-stackless.msi` : http://www.stackless.com/binaries/python-3.3.6150.amd64-stackless.msi
 .. _`python-3.3.6-stackless.msi` : http://www.stackless.com/binaries/python-3.3.6150-stackless.msi
-.. _`python-2.7.12-stackless.msi` : http://www.stackless.com/binaries/python-2.7.12150-stackless.msi
-.. _`python-2.7.12.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.12150.amd64-stackless.msi
-.. _`python-2.7.12-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.12150-pdb-stackless.zip
-.. _`python-2.7.12.amd64-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.12150.amd64-pdb-stackless.zip
+.. _`python-2.7.13-stackless.msi` : http://www.stackless.com/binaries/python-2.7.13150-stackless.msi
+.. _`python-2.7.13.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.13150.amd64-stackless.msi
+.. _`python-2.7.13-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.13150-pdb-stackless.zip
+.. _`python-2.7.13.amd64-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.13150.amd64-pdb-stackless.zip
