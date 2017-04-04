@@ -21,16 +21,31 @@ repository, you can download it directly from here:
 Binaries
 ========
 
+Anaconda
+--------
+
+If you use the marvellous Python distribution `Anaconda <https://www.continuum.io/anaconda-overview>`_
+or `Miniconda <https://conda.io/miniconda.html>`_ you can install Stackless-Python from the 
+`anaconda.org channel stackless <https://anaconda.org/stackless>`_. 
+
+#. Add the channel to your configuration::
+
+   $ conda config --add channels stackless
+
+#. Add the (meta-) package "stackless"::
+
+   $ conda install stackless
+
+The package "stackless" utilises the 
+`conda feature mechanism <https://conda.io/docs/building/meta-yaml.html#id2>`_ 
+to replace the regular C-Python by Stackless-Python.
+
 Unix and Linux users
 --------------------
 
-Please use the source code to compile
-your own copy of Stackless Python.
+Please use the source code to compile your own copy of Stackless Python or have
+a look at `Miniconda <https://conda.io/miniconda.html>`_.
 
-Alternatively, for the versions of Stackless which it
-supports, you may be able to make use of the
-PyPI `stackless-python <https://pypi.python.org/pypi/stackless-python>`_ installer.
-See below for details.
 
 Mac OS X users
 --------------
@@ -63,6 +78,13 @@ Debug Files
 
 PyPI Installer
 --------------
+
+.. warning::
+   This installer is now deprecated, because
+
+   * it is not compatible with newer Linux distributions
+   * it depends on a misfeature of the ancient distutils
+   * `Miniconda <https://conda.io/miniconda.html>`_ provides a better alternative
 
 .. note::
    On Debian based system the pip installer needs to compile some missing modules. Therefore you need to
