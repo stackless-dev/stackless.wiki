@@ -53,6 +53,7 @@ Prepare the release
 #. Upload to stackless.com/binaries/.
 #. Find someone to generate the 32 & 64 bit msi installers. Anselm can do that.
 #. Find someone to generate the MacOS installer.  Do not block on this step if not possible.
+#. `Build Stackless for Conda <BuildForConda>`_
 #. Announce: update the `download page <Download>`_ and `archived downloads page <Archives>`_.
 
 
@@ -99,3 +100,8 @@ The general rule is to follow the documentation. But there are a few obstacles.
    Solution: remove the content of the file *Stackless\\platf\\switch_x64_masm.asm* except for the final ``END``
    statement. (This assembly file does not get processed by CPP. Therefore the CPP macro STACKLESS_OFF does not
    affect the assembler.)
+
+How to build Stackless for Conda
+--------------------------------
+
+See `Build Stackless for Conda <BuildForConda>`_.
