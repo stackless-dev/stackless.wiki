@@ -9,6 +9,7 @@ If for some reason, you are not able to obtain the source code from the
 `Mercurial <Mercurial>`_ repository,
 you can download it directly from here:
 
+  - Python 3.4.3: `stackless-343-export.tar.xz`_ (13.9 MB) (md5_ 0994a4c6428133dd77756c7229021b6a)
   - Python 3.4.2: `stackless-342-export.tar.xz`_ (13.7 MB) (md5_ 15c82e4d8634552e9d7a3fe617ca6075)
   - Python 3.3.6: `stackless-336-export.tar.xz`_ (11.7 MB) (md5_ 500160803d65cf79fb7eb95fa3dea634)
   - Python 3.3.5: `stackless-335-export.tar.bz2`_ (14.5 MB) (md5_ f3970d783f146ad21bfb6ae7b8cf6f01)
@@ -247,6 +248,7 @@ These binary snapshots are the frozen stable status for Python 2.2:
   - `python2.2.dll for Win32 debug`_ (md5_ 4b7d7f97e4bb8c4a60f56503ed5a4b8d)
 
 .. _md5: MD5
+.. _`stackless-343-export.tar.xz`: http://www.stackless.com/binaries/stackless-343-export.tar.xz
 .. _`stackless-342-export.tar.xz`: http://www.stackless.com/binaries/stackless-342-export.tar.xz
 .. _`stackless-336-export.tar.xz`: http://www.stackless.com/binaries/stackless-336-export.tar.xz
 .. _`stackless-335-export.tar.bz2`: http://www.stackless.com/binaries/stackless-335-export.tar.bz2
