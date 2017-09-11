@@ -8,7 +8,7 @@ Source Code
 ===========
 
 If for some reason, you are not able to obtain the source
-code from the appropriate branch in the `Mercurial <Mercurial>`_
+code from the appropriate branch in the `Git repository <https://github.com/stackless-dev/stackless>`_
 repository, you can download it directly from here:
 
 - Python 3.5.4: `stackless-354-export.tar.xz`_ (14.8 MB) (md5_ 97979d9585e4f193dfa9085454f3a6d9)
