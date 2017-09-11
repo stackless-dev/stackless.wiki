@@ -94,11 +94,11 @@ Very old and outdated documentation can also be found on the
 Stackless Development
 =====================
 
-If you found a `bug <https://bitbucket.org/stackless-dev/stackless/issues?status=new&status=open>`_,
-want to `browse the source code <https://bitbucket.org/stackless-dev/stackless/src>`_,
-or have a `pull request <https://confluence.atlassian.com/display/BITBUCKET/Work+with+pull+requests>`_,
-have a look at the `Stackless project page <https://bitbucket.org/stackless-dev/stackless>`_
-at Bitbucket.
+If you found a `bug <https://github.com/stackless-dev/stackless/issues>`_,
+want to `browse the source code <https://github.com/stackless-dev/stackless>`_,
+or have a `pull request <https://help.github.com/articles/about-pull-requests>`_,
+have a look at the `Stackless project page <https://github.com/stackless-dev/stackless>`_
+at GitHub.
 
 If you are a Stackless core developer, you may be interested in the following pages:
 
