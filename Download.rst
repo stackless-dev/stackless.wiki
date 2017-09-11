@@ -11,10 +11,9 @@ If for some reason, you are not able to obtain the source
 code from the appropriate branch in the `Mercurial <Mercurial>`_
 repository, you can download it directly from here:
 
-- Python 3.4.3: `stackless-343-export.tar.xz`_ (13.9 MB) (md5_ 0994a4c6428133dd77756c7229021b6a)
+- Python 3.5.4: `stackless-354-export.tar.xz`_ (14.8 MB) (md5_ 97979d9585e4f193dfa9085454f3a6d9)
+- Python 3.4.7: `stackless-347-export.tar.xz`_ (14.0 MB) (md5_ d02c0ec83c36ae1f7d8883062c41f2a2)
 - Python 3.3.6: `stackless-336-export.tar.xz`_ (11.7 MB) (md5_ 500160803d65cf79fb7eb95fa3dea634)
-- Python 3.2.5: `stackless-325-export.tar.bz2`_ (11.2 MB) (md5_ 39eebb5701ca0afd0f73507fbfeda7fb)
-- Python 3.2.5: `stackless-325-export.tar.xz`_ (9.0 MB) (md5_ 0a394b54ac8c5ba0406d24f9fe3b554c)
 - Python 2.7.13: `stackless-2713-export.tar.xz`_ (12.1 MB) (md5_ d05ce87ad8c831ae70629197cdee0965)
 
 
