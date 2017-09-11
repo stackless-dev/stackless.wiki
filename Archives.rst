@@ -9,6 +9,12 @@ If for some reason, you are not able to obtain the source code from the
 `Mercurial <Mercurial>`_ repository,
 you can download it directly from here:
 
+  - Python 3.5.4: `stackless-354-export.tar.xz`_ (14.8 MB) (md5_ 97979d9585e4f193dfa9085454f3a6d9)
+  - Python 3.5.3: `stackless-353-export.tar.xz`_ (14.7 MB) (md5_ 3ef8934abfcd2a753eb4ed06b1cc35b6)
+  - Python 3.4.7: `stackless-347-export.tar.xz`_ (14.0 MB) (md5_ d02c0ec83c36ae1f7d8883062c41f2a2)
+  - Python 3.4.6: `stackless-346-export.tar.xz`_ (14.0 MB) (md5_ ab8663cc6285d915f7440e2e9c9b1974)
+  - Python 3.4.5: `stackless-345-export.tar.xz`_ (14.0 MB) (md5_ 3cfb8c202335ac10931a19bf135d3ee5)
+  - Python 3.4.4: `stackless-344-export.tar.xz`_ (13.8 MB) (md5_ 60a451b129acc3cb03cd48c54ff36b76)
   - Python 3.4.3: `stackless-343-export.tar.xz`_ (13.9 MB) (md5_ 0994a4c6428133dd77756c7229021b6a)
   - Python 3.4.2: `stackless-342-export.tar.xz`_ (13.7 MB) (md5_ 15c82e4d8634552e9d7a3fe617ca6075)
   - Python 3.3.6: `stackless-336-export.tar.xz`_ (11.7 MB) (md5_ 500160803d65cf79fb7eb95fa3dea634)
@@ -248,6 +254,12 @@ These binary snapshots are the frozen stable status for Python 2.2:
   - `python2.2.dll for Win32 debug`_ (md5_ 4b7d7f97e4bb8c4a60f56503ed5a4b8d)
 
 .. _md5: MD5
+.. _`stackless-354-export.tar.xz`: http://www.stackless.com/binaries/stackless-354-export.tar.xz
+.. _`stackless-353-export.tar.xz`: http://www.stackless.com/binaries/stackless-353-export.tar.xz
+.. _`stackless-347-export.tar.xz`: http://www.stackless.com/binaries/stackless-347-export.tar.xz
+.. _`stackless-346-export.tar.xz`: http://www.stackless.com/binaries/stackless-346-export.tar.xz
+.. _`stackless-345-export.tar.xz`: http://www.stackless.com/binaries/stackless-345-export.tar.xz
+.. _`stackless-344-export.tar.xz`: http://www.stackless.com/binaries/stackless-344-export.tar.xz
 .. _`stackless-343-export.tar.xz`: http://www.stackless.com/binaries/stackless-343-export.tar.xz
 .. _`stackless-342-export.tar.xz`: http://www.stackless.com/binaries/stackless-342-export.tar.xz
 .. _`stackless-336-export.tar.xz`: http://www.stackless.com/binaries/stackless-336-export.tar.xz
