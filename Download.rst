@@ -13,7 +13,6 @@ repository, you can download it directly from here:
 
 - Python 3.5.4: `stackless-354-export.tar.xz`_ (14.8 MB) (md5_ 97979d9585e4f193dfa9085454f3a6d9)
 - Python 3.4.7: `stackless-347-export.tar.xz`_ (14.0 MB) (md5_ d02c0ec83c36ae1f7d8883062c41f2a2)
-- Python 3.3.6: `stackless-336-export.tar.xz`_ (11.7 MB) (md5_ 500160803d65cf79fb7eb95fa3dea634)
 - Python 2.7.13: `stackless-2713-export.tar.xz`_ (12.1 MB) (md5_ d05ce87ad8c831ae70629197cdee0965)
 
 
@@ -50,7 +49,6 @@ Mac OS X users
 --------------
 
   - Python 3.4.2: `stackless-3.4.2-macosx10.8-2015-02-15.dmg`_ (20.2 MB) (md5_ 769ee269e7df0eafb06afdd60391920a)
-  - Python 3.3.5: `stackless-3.3.5-macosx10.7-2014-07-28.dmg`_ (20.2 MB) (md5_ 0f314de9caf43fc28316ec0e943f0c4c)
   - Python 2.7.9: `stackless-2.7.9-macosx10.7-2015-02-08.dmg`_ (22.1 MB) (md5_ 340e5a6a0dc3a22fb0860f37f5c5365f)
 
 These installers replace your existing Python installation.  Note that Stackless should work exactly like standard Python, if the Stackless functionality is not used.
@@ -66,8 +64,6 @@ C-Python, if you choose the "Install just for me" option.
 Installers
 ----------
 
-  - Python 3.3.6: `python-3.3.6-stackless.msi`_ (21.1 MB) (md5_ 41b1dba020023ed9e8e17e7d4ecd36f8)
-  - Python 3.3.6.amd64: `python-3.3.6.amd64-stackless.msi`_ (21.7 MB) (md5_ 035614d81ff2427af84e0dc52624d506)
   - Python 2.7.13: `python-2.7.13-stackless.msi`_ (19.5 MB) (md5_ c7b51455c2a60a663487005353a7682f)
   - Python 2.7.13 amd64: `python-2.7.13.amd64-stackless.msi`_ (19.4 MB) (md5_ 76b9eca03735ae778b0f49af7db38fb2)
 
@@ -108,15 +104,11 @@ or::
 .. _md5: MD5
 .. _`stackless-354-export.tar.xz`: http://www.stackless.com/binaries/stackless-354-export.tar.xz
 .. _`stackless-347-export.tar.xz`: http://www.stackless.com/binaries/stackless-347-export.tar.xz
-.. _`stackless-336-export.tar.xz`: http://www.stackless.com/binaries/stackless-336-export.tar.xz
 .. _`stackless-2713-export.tar.xz`: http://www.stackless.com/binaries/stackless-2713-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
 .. _`stackless-3.4.2-macosx10.8-2015-02-15.dmg` : http://www.stackless.com/binaries/stackless-3.4.2-macosx10.8-2015-02-15.dmg
-.. _`stackless-3.3.5-macosx10.7-2014-07-28.dmg` : http://www.stackless.com/binaries/stackless-3.3.5-macosx10.7-2014-07-28.dmg
 .. _`stackless-2.7.9-macosx10.7-2015-02-08.dmg` : http://www.stackless.com/binaries/stackless-2.7.9-macosx10.7-2015-02-08.dmg
 
-.. _`python-3.3.6.amd64-stackless.msi` : http://www.stackless.com/binaries/python-3.3.6150.amd64-stackless.msi
-.. _`python-3.3.6-stackless.msi` : http://www.stackless.com/binaries/python-3.3.6150-stackless.msi
 .. _`python-2.7.13-stackless.msi` : http://www.stackless.com/binaries/python-2.7.13150-stackless.msi
 .. _`python-2.7.13.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.13150.amd64-stackless.msi
 .. _`python-2.7.13-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.13150-pdb-stackless.zip
