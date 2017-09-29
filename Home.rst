@@ -68,7 +68,7 @@ Downloads
 
 Our `download page <Download>`_ provides released source archives
 and a few pre-compiled installers [*]_. Alternatively you fetch the latest
-source from this `Mercurial <Mercurial>`_ repository.
+source from this `Git <https://github.com/stackless-dev/stackless>`_ repository.
 
 If you need to compile your own copy from source, simply follow the instructions
 in the README file of the source code. The installation process doesn't differ
@@ -80,7 +80,7 @@ Learning to use Stackless
 There are currently five main places that you can look
 for information on how to use Stackless:
 
-  - The documentation: `2.7.13 <http://stackless.readthedocs.org/en/v2.7.13-slp/>`_, `3.2.5 <http://stackless.readthedocs.org/en/v3.2.5-slp/>`_, `3.3.5 <http://stackless.readthedocs.org/en/v3.3.5-slp/>`_, `3.4.3 <http://stackless.readthedocs.io/en/3.4-slp/>`_
+  - The documentation: `2.7.14 <http://stackless.readthedocs.org/en/v2.7.14-slp/>`_, `3.3.7 <http://stackless.readthedocs.org/en/v3.3.7-slp/>`_, `3.4.7 <http://stackless.readthedocs.io/en/v3.4.7-slp/>`_, `3.5.4 <http://stackless.readthedocs.io/en/v3.5.4-slp/>`_
   - The tutorial "`Introduction to Concurrent Programming with Stackless Python`_",
     written by Grant Olson. [*]_
   - The mailing list archives_.
