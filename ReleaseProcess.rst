@@ -80,8 +80,21 @@ of archive members.
 
 Use the script `stackless/Stackless/Tools/create_source_archive.sh <https://bitbucket.org/stackless-dev/stackless/src/9f2a496e6ba2cf9680e357451a8d75821d0ebb72/Stackless/Tools/create_source_archive.sh?at=2.7-slp>`_ to create a source archive.
 
-How to Compile for Windows X64
-------------------------------
+How to Compile for Windows - v3.5.x and newer
+---------------------------------------------
+
+First make sure that you can compile Stackless Python. Follow the instructions in PCBuild\readme.txt. Then build a release. Follow the instructions in Tools\msi\README.txt. Clean your sandbox and run::
+
+   > cd Tools\msi
+   > buildrelease.bat --out \some\temporary\dir --skip-nuget
+
+Then test the installers in \some\temporary\dir. If they are OK, upload them. Log into stackless.com and create the version-directory /var/www/stackless/binaries/MSI/$VERSION_NUMBER. VERSION_NUMBER is something like "3.5.4". Then add your ssh-key for stackless.com to Pageant and run::
+
+   > uploadrelease.bat --host stackless.com --user root --target /var/www/stackless/binaries/MSI --skip-purge
+
+
+How to Compile for Windows X64 (2.7 and pre 3.5)
+------------------------------------------------
 The general rule is to follow the documentation. But there are a few obstacles.
 
 #. After fetching *openssl* the modules ssl and hashlib fail to build. 
