@@ -68,26 +68,27 @@ you can download it directly from here:
 Documentation
 ==============
 
-========== ================================================ ============ ===================================
+========== ================================================ =============== ==================================
  Format	                          File	                       Size     	          MD5 Checksum
-========== ================================================ ============ ===================================
-  html	        stackless-python-2.7.5-docs-html.zip_	      6.7 Mb	  3154a134618a422c7e18a0efe9444ad7
-  html	        stackless-python-2.7.5-docs-html.tar.bz2_     4.2 Mb	  d3c524dd561e489f6a7b7816b351c1f5
-  html	        stackless-python-2.7.4-docs-html.zip_	      6.7 Mb	  7654a179d06b76f416eed69195a42b2f
-  html	        stackless-python-2.7.4-docs-html.tar.bz2_     4.2 Mb	  1524813b68469808b0a46ed4548d0238
-  html	        stackless-python-2.7.4rc2-docs-html.zip_	  6.7 Mb	  87a7f8d26effaef9059122f097d1a03b
-  html	      stackless-python-2.7.4rc2-docs-html.tar.bz2_    4.2 Mb	  010e550871543ef7163a184c46993061
-  html	        stackless-python-2.7.2-docs-html.zip_	      6.9 Mb	  3d8015ff8459286e2f780c7db7d77fb5
-  html	        stackless-python-2.7.2-docs-html.tar.bz2_     4.2 Mb	  d95fa0a4369711070766615ae0a7a993
-  chm	                   python279sl.chm_	                  5.9 Mb      8ec553b89b283909ef7b375dcbdd8911
-  chm	                   python278sl.chm_	                  5.9 Mb      25a91a3d4a3cab217f7b37f0196a24a1
-  chm	                   python277sl.chm_	                  5.9 Mb      e0bb11d769679badb4a6728ccc0694ba
-  chm	                   python276sl.chm_	                  5.8 Mb      d3c85395262186ffe08741920423f21e
-  chm	                   python275sl.chm_	                  5.8 Mb      9427a068307a44135b32658bc73f6126
-  chm	                   python274sl.chm_	                  5.8 Mb      cde1f2ab81b224d3e40b00941eaa8306
-  chm	                   python274rc2sl.chm_	              5.9 Mb      5a72599b68a7e46aa9de82a18df94518
-  chm	                   python272sl.chm_	                  5.9 Mb      e33581bf875734566d4f0beda4d6d4ae
-========== ================================================ ============ ===================================
+========== ================================================ =============== ==================================
+  html	        stackless-python-2.7.5-docs-html.zip_	      6.7 Mb	     3154a134618a422c7e18a0efe9444ad7
+  html	        stackless-python-2.7.5-docs-html.tar.bz2_     4.2 Mb	     d3c524dd561e489f6a7b7816b351c1f5
+  html	        stackless-python-2.7.4-docs-html.zip_	      6.7 Mb	     7654a179d06b76f416eed69195a42b2f
+  html	        stackless-python-2.7.4-docs-html.tar.bz2_     4.2 Mb	     1524813b68469808b0a46ed4548d0238
+  html	        stackless-python-2.7.4rc2-docs-html.zip_      6.7 Mb	     87a7f8d26effaef9059122f097d1a03b
+  html	      stackless-python-2.7.4rc2-docs-html.tar.bz2_    4.2 Mb	     010e550871543ef7163a184c46993061
+  html	        stackless-python-2.7.2-docs-html.zip_	      6.9 Mb	     3d8015ff8459286e2f780c7db7d77fb5
+  html	        stackless-python-2.7.2-docs-html.tar.bz2_     4.2 Mb	     d95fa0a4369711070766615ae0a7a993
+  chm                      python354sl.chm_                  7644783 Byte    bf24ceb1fc1fc5ed7d2d82fbd22efec4
+  chm	                   python279sl.chm_	                  5.9 Mb     8ec553b89b283909ef7b375dcbdd8911
+  chm	                   python278sl.chm_	                  5.9 Mb     25a91a3d4a3cab217f7b37f0196a24a1
+  chm	                   python277sl.chm_	                  5.9 Mb     e0bb11d769679badb4a6728ccc0694ba
+  chm	                   python276sl.chm_	                  5.8 Mb     d3c85395262186ffe08741920423f21e
+  chm	                   python275sl.chm_	                  5.8 Mb     9427a068307a44135b32658bc73f6126
+  chm	                   python274sl.chm_	                  5.8 Mb     cde1f2ab81b224d3e40b00941eaa8306
+  chm	                   python274rc2sl.chm_	              5.9 Mb         5a72599b68a7e46aa9de82a18df94518
+  chm	                   python272sl.chm_	                  5.9 Mb     e33581bf875734566d4f0beda4d6d4ae
+========== ================================================ =============== ==================================
 
 Binaries
 ========
@@ -132,6 +133,10 @@ as regular C-Python. Therefore you can't install them alongside regular C-Python
 Installers
 ~~~~~~~~~~
 
+  - Python 3.5.4 x86: `stackless-3.5.4.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4.exe>`_ (29348732 Byte) (md5_ 252443de9fe3cc512276e6666831f65a)
+  - Python 3.5.4 x86 webinstall: `stackless-3.5.4-webinstall.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-webinstall.exe>`_ (930328 Byte) (md5_ 52e218b026738da2915b8d13af416e25)
+  - Python 3.5.4 x86-64: `stackless-3.5.4-amd64.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-amd64.exe>`_ (30079814 Byte) (md5_ c72e100abbf97a0b2f5ca4949806efef)
+  - Python 3.5.4 x86-64 webinstall: `stackless-3.5.4-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-amd64-webinstall.exe>`_ (955681 Byte) (md5_ d32ac58b9d048d1c217eb56dd0d5ab46)
   - Python 3.4.7: `python-3.4.7-stackless.msi`_ (24.9 MB) (md5_ 491498b30ace5a4d7906c9126278b3a1)
   - Python 3.4.7.amd64: `python-3.4.7.amd64-stackless.msi`_ (24.5 MB) (md5_ d1d155db8e8c23ed4824138eb3828cd2)
   - Python 3.4.7: `python-3.4.7-pdb-stackless.zip`_ (29.0 MB) (md5_ 4417523c092d64a6112d6a608775966a)
@@ -190,6 +195,13 @@ Installers
 
 Binary Snapshots
 ~~~~~~~~~~~~~~~~
+
+Embeddable zip files
+
+  - Python 3.5.4 x86: `stackless-3.5.4-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-embed-win32.zip>`_ (6247977 Byte) (md5_ 5bc2a47064abb6f9ff2eef0fbec5b6e5)
+  - Python 3.5.4 x86-64: `stackless-3.5.4-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-embed-amd64.zip>`_ (7085488 Byte) (md5_ 791aeed6d6ac9d1907a95ffb72faa33c)
+
+Legacy Stuff
 
 If you are downloading one of these binary snapshots, you are
 intending to create a Stackless Python installation through
@@ -329,6 +341,7 @@ These binary snapshots are the frozen stable status for Python 2.2:
 .. _`stackless-python-2.7.4rc2-docs-html.tar.bz2`: http://www.stackless.com/binaries/doc/stackless-python-2.7.4rc2-docs-html.tar.bz2
 .. _`stackless-python-2.7.2-docs-html.zip`: http://www.stackless.com/binaries/doc/stackless-python-2.7.2-docs-html.zip
 .. _`stackless-python-2.7.2-docs-html.tar.bz2`: http://www.stackless.com/binaries/doc/stackless-python-2.7.2-docs-html.tar.bz2
+.. _`python354sl.chm`: http://www.stackless.com/binaries/MSI/3.5.4/python354sl.chm
 .. _`python279sl.chm`: http://www.stackless.com/binaries/doc/python279sl.chm
 .. _`python278sl.chm`: http://www.stackless.com/binaries/doc/python278sl.chm
 .. _`python277sl.chm`: http://www.stackless.com/binaries/doc/python277sl.chm
