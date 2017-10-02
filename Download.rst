@@ -48,8 +48,12 @@ a look at `Miniconda <https://conda.io/miniconda.html>`_.
 Mac OS X users
 --------------
 
-  - Python 3.4.2: `stackless-3.4.2-macosx10.8-2015-02-15.dmg`_ (20.2 MB) (md5_ 769ee269e7df0eafb06afdd60391920a)
-  - Python 2.7.9: `stackless-2.7.9-macosx10.7-2015-02-08.dmg`_ (22.1 MB) (md5_ 340e5a6a0dc3a22fb0860f37f5c5365f)
+.. note::
+   We need volunteers to build Stackless for macOS.
+
+- Python 3.4.2: `stackless-3.4.2-macosx10.8-2015-02-15.dmg`_ (20.2 MB) (md5_ 769ee269e7df0eafb06afdd60391920a)
+
+- Python 2.7.9: `stackless-2.7.9-macosx10.7-2015-02-08.dmg`_ (22.1 MB) (md5_ 340e5a6a0dc3a22fb0860f37f5c5365f)
 
 These installers replace your existing Python installation.  Note that Stackless should work exactly like standard Python, if the Stackless functionality is not used.
 
@@ -62,18 +66,29 @@ corresponding regular C-Python installer. Alternatively you can install them alo
 C-Python, if you choose the "Install just for me" option.
 
 Installers
-----------
+~~~~~~~~~~
 
-  - Python 2.7.14: `python-2.7.14-stackless.msi`_ (20.4 MB) (md5_ 3537d61a59a08d5a1f0057962e3f3b7a)
-  - Python 2.7.14 amd64: `python-2.7.14.amd64-stackless.msi`_ (20.3 MB) (md5_ 59f8ab5a99921cf761e0cdb78b5cdd35)
-  - Python 3.4.7: `python-3.4.7-stackless.msi`_ (24.9 MB) (md5_ 491498b30ace5a4d7906c9126278b3a1)
-  - Python 3.4.7.amd64: `python-3.4.7.amd64-stackless.msi`_ (24.5 MB) (md5_ d1d155db8e8c23ed4824138eb3828cd2)
+- Python 3.5.4 x86: `stackless-3.5.4.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4.exe>`_ (29348732 Byte) (md5_ 252443de9fe3cc512276e6666831f65a)
+- Python 3.5.4 x86 webinstall: `stackless-3.5.4-webinstall.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-webinstall.exe>`_ (930328 Byte) (md5_ 52e218b026738da2915b8d13af416e25)
+- Python 3.5.4 x86-64: `stackless-3.5.4-amd64.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-amd64.exe>`_ (30079814 Byte) (md5_ c72e100abbf97a0b2f5ca4949806efef)
+- Python 3.5.4 x86-64 webinstall: `stackless-3.5.4-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-amd64-webinstall.exe>`_ (955681 Byte) (md5_ d32ac58b9d048d1c217eb56dd0d5ab46)
+- Python 2.7.14: `python-2.7.14-stackless.msi`_ (20.4 MB) (md5_ 3537d61a59a08d5a1f0057962e3f3b7a)
+- Python 2.7.14 amd64: `python-2.7.14.amd64-stackless.msi`_ (20.3 MB) (md5_ 59f8ab5a99921cf761e0cdb78b5cdd35)
+- Python 3.4.7: `python-3.4.7-stackless.msi`_ (24.9 MB) (md5_ 491498b30ace5a4d7906c9126278b3a1)
+- Python 3.4.7.amd64: `python-3.4.7.amd64-stackless.msi`_ (24.5 MB) (md5_ d1d155db8e8c23ed4824138eb3828cd2)
 
-Debug Files
-  - Python 2.7.14: `python-2.7.14-pdb-stackless.zip`_ (24.6 MB) (md5_ b2c17c7115e01437e247099daaf6b6de)
-  - Python 2.7.14 amd64: `python-2.7.14.amd64-pdb-stackless.zip`_ (23.3 MB) (md5_ 0c402edef6ab5a9ea12abd5fa59d3695)
-  - Python 3.4.7: `python-3.4.7-pdb-stackless.zip`_ (29.0 MB) (md5_ 4417523c092d64a6112d6a608775966a)
-  - Python 3.4.7 amd64: `python-3.4.7.amd64-pdb-stackless.zip`_ (24.2 MB) (md5_ 06f9cb2834747b68cd2c2679b4a646da)
+Debug Files for *.msi-Installers
+
+- Python 2.7.14: `python-2.7.14-pdb-stackless.zip`_ (24.6 MB) (md5_ b2c17c7115e01437e247099daaf6b6de)
+- Python 2.7.14 amd64: `python-2.7.14.amd64-pdb-stackless.zip`_ (23.3 MB) (md5_ 0c402edef6ab5a9ea12abd5fa59d3695)
+- Python 3.4.7: `python-3.4.7-pdb-stackless.zip`_ (29.0 MB) (md5_ 4417523c092d64a6112d6a608775966a)
+- Python 3.4.7 amd64: `python-3.4.7.amd64-pdb-stackless.zip`_ (24.2 MB) (md5_ 06f9cb2834747b68cd2c2679b4a646da)
+
+Embeddable Zip Files
+~~~~~~~~~~~~~~~~~~~~
+
+- Python 3.5.4 x86: `stackless-3.5.4-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-embed-win32.zip>`_ (6247977 Byte) (md5_ 5bc2a47064abb6f9ff2eef0fbec5b6e5)
+- Python 3.5.4 x86-64: `stackless-3.5.4-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-embed-amd64.zip>`_ (7085488 Byte) (md5_ 791aeed6d6ac9d1907a95ffb72faa33c)
 
 PyPI Installer
 --------------
