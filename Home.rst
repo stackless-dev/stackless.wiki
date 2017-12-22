@@ -2,16 +2,9 @@
 About Stackless
 ===============
 
-.. note:: Technical problems during a system upgrade of www.stackless.com caused the
-   loss of the trac database. Since then www.stackless.com was down.
-
-   Because the current development activities have been moved to Bitbucket, Christian Tismer and I decided
-   not to rebuild the trac-installation on www.stackless.com. Instead we will use this wiki.
-   Fortunately www.archive.org has a recent copy of stackless, even including most sources.
-   I extracted all relevant files from www.archive.org and made them available as
-   https://bitbucket.org/stackless-dev/stackless/downloads/pre2016_stackless.com_from_archive.org.tar.bz2
-
-   Now we're recreating the content of www.stackless.com here.
+.. note:: The development of Stackless has been moved to 
+   https://github.com/stackless-dev/stackless. The wiki remains here,
+   until someone has time to migrate it too. Volunteers are welcome.
 
 
 An introduction for newcomers
@@ -80,7 +73,14 @@ Learning to use Stackless
 There are currently five main places that you can look
 for information on how to use Stackless:
 
-  - The documentation: `2.7.14 <http://stackless.readthedocs.org/en/v2.7.14-slp/>`_, `3.3.7 <http://stackless.readthedocs.org/en/v3.3.7-slp/>`_, `3.4.7 <http://stackless.readthedocs.io/en/v3.4.7-slp/>`_, `3.5.4 <http://stackless.readthedocs.io/en/v3.5.4-slp/>`_
+  - The documentation:
+    `3.6.4 <http://stackless.readthedocs.io/en/v3.6.4-slp/>`_ and 
+    `2.7.14 <http://stackless.readthedocs.org/en/v2.7.14-slp/>`_
+
+    Older versions: 
+    `3.3.7 <http://stackless.readthedocs.org/en/v3.3.7-slp/>`_,
+    `3.4.7 <http://stackless.readthedocs.io/en/v3.4.7-slp/>`_,
+    `3.5.4 <http://stackless.readthedocs.io/en/v3.5.4-slp/>`_
   - The tutorial "`Introduction to Concurrent Programming with Stackless Python`_",
     written by Grant Olson. [*]_
   - The mailing list archives_.
