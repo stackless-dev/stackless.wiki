@@ -11,8 +11,8 @@ If for some reason, you are not able to obtain the source
 code from the appropriate branch in the `Git repository <https://github.com/stackless-dev/stackless>`_
 repository, you can download it directly from here:
 
+- Python 3.6.4: `stackless-364-export.tar.xz`_ (16.4 MB) (md5_ 8970e694ed5c1a49247fd54137b6b862)
 - Python 3.5.4: `stackless-354-export.tar.xz`_ (14.8 MB) (md5_ 97979d9585e4f193dfa9085454f3a6d9)
-- Python 3.4.7: `stackless-347-export.tar.xz`_ (14.0 MB) (md5_ d02c0ec83c36ae1f7d8883062c41f2a2)
 - Python 2.7.14: `stackless-2714-export.tar.xz`_ (12.1 MB) (md5_ 739fce11a059da5b150f631d22b3dfbd)
 
 
@@ -68,25 +68,27 @@ C-Python, if you choose the "Install just for me" option.
 Installers
 ~~~~~~~~~~
 
+- Python 3.6.4 x86: `stackless-3.6.4.exe <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4.exe>`_ (30651554 Byte) (md5_ 7b4828d55f0f7602c9000f2d469a4266)
+- Python 3.6.4 x86 webinstall: `stackless-3.6.4-webinstall.exe <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4-webinstall.exe>`_ (1276451 Byte) (md5_ a2fd71e3c6b5478c58adf6a6f2694c14)
+- Python 3.6.4 x86-64: `stackless-3.6.4-amd64.exe <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4-amd64.exe>`_ (31706656 Byte) (md5_ da2a263b1e1fc9a1ee3861c9bb86006f)
+- Python 3.6.4 x86-64 webinstall: `stackless-3.6.4-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4-amd64-webinstall.exe>`_ (1302736 Byte) (md5_ 28602fb9f86e917ba6ff64dbaa899718)
 - Python 3.5.4 x86: `stackless-3.5.4.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4.exe>`_ (29348732 Byte) (md5_ 252443de9fe3cc512276e6666831f65a)
 - Python 3.5.4 x86 webinstall: `stackless-3.5.4-webinstall.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-webinstall.exe>`_ (930328 Byte) (md5_ 52e218b026738da2915b8d13af416e25)
 - Python 3.5.4 x86-64: `stackless-3.5.4-amd64.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-amd64.exe>`_ (30079814 Byte) (md5_ c72e100abbf97a0b2f5ca4949806efef)
 - Python 3.5.4 x86-64 webinstall: `stackless-3.5.4-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-amd64-webinstall.exe>`_ (955681 Byte) (md5_ d32ac58b9d048d1c217eb56dd0d5ab46)
 - Python 2.7.14: `python-2.7.14-stackless.msi`_ (20.4 MB) (md5_ 3537d61a59a08d5a1f0057962e3f3b7a)
 - Python 2.7.14 amd64: `python-2.7.14.amd64-stackless.msi`_ (20.3 MB) (md5_ 59f8ab5a99921cf761e0cdb78b5cdd35)
-- Python 3.4.7: `python-3.4.7-stackless.msi`_ (24.9 MB) (md5_ 491498b30ace5a4d7906c9126278b3a1)
-- Python 3.4.7.amd64: `python-3.4.7.amd64-stackless.msi`_ (24.5 MB) (md5_ d1d155db8e8c23ed4824138eb3828cd2)
 
 Debug Files for *.msi-Installers
 
 - Python 2.7.14: `python-2.7.14-pdb-stackless.zip`_ (24.6 MB) (md5_ b2c17c7115e01437e247099daaf6b6de)
 - Python 2.7.14 amd64: `python-2.7.14.amd64-pdb-stackless.zip`_ (23.3 MB) (md5_ 0c402edef6ab5a9ea12abd5fa59d3695)
-- Python 3.4.7: `python-3.4.7-pdb-stackless.zip`_ (29.0 MB) (md5_ 4417523c092d64a6112d6a608775966a)
-- Python 3.4.7 amd64: `python-3.4.7.amd64-pdb-stackless.zip`_ (24.2 MB) (md5_ 06f9cb2834747b68cd2c2679b4a646da)
 
 Embeddable Zip Files
 ~~~~~~~~~~~~~~~~~~~~
 
+- Python 3.6.4 x86: `stackless-3.6.4-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4-embed-win32.zip>`_ (6318269 Byte) (md5_ a4be914025fb9ccafbbcd855e483332d)
+- Python 3.6.4 x86-64: `stackless-3.6.4-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4-embed-amd64.zip>`_ (6998787 Byte) (md5_ 06990b39accb85f30060bc87f7fce70b)
 - Python 3.5.4 x86: `stackless-3.5.4-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-embed-win32.zip>`_ (6247977 Byte) (md5_ 5bc2a47064abb6f9ff2eef0fbec5b6e5)
 - Python 3.5.4 x86-64: `stackless-3.5.4-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-embed-amd64.zip>`_ (7085488 Byte) (md5_ 791aeed6d6ac9d1907a95ffb72faa33c)
 
@@ -121,17 +123,13 @@ or::
 
 
 .. _md5: MD5
+.. _`stackless-364-export.tar.xz`: http://www.stackless.com/binaries/stackless-364-export.tar.xz
 .. _`stackless-354-export.tar.xz`: http://www.stackless.com/binaries/stackless-354-export.tar.xz
-.. _`stackless-347-export.tar.xz`: http://www.stackless.com/binaries/stackless-347-export.tar.xz
 .. _`stackless-2714-export.tar.xz`: http://www.stackless.com/binaries/stackless-2714-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
 .. _`stackless-3.4.2-macosx10.8-2015-02-15.dmg` : http://www.stackless.com/binaries/stackless-3.4.2-macosx10.8-2015-02-15.dmg
 .. _`stackless-2.7.9-macosx10.7-2015-02-08.dmg` : http://www.stackless.com/binaries/stackless-2.7.9-macosx10.7-2015-02-08.dmg
 
-.. _`python-3.4.7.amd64-stackless.msi` : http://www.stackless.com/binaries/python-3.4.7.amd64-stackless.msi
-.. _`python-3.4.7-stackless.msi` : http://www.stackless.com/binaries/python-3.4.7-stackless.msi
-.. _`python-3.4.7-pdb-stackless.zip` : http://www.stackless.com/binaries/python-3.4.7-pdb-stackless.zip
-.. _`python-3.4.7.amd64-pdb-stackless.zip` : http://www.stackless.com/binaries/python-3.4.7.amd64-pdb-stackless.zip
 .. _`python-2.7.14-stackless.msi` : http://www.stackless.com/binaries/python-2.7.14150-stackless.msi
 .. _`python-2.7.14.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.14150.amd64-stackless.msi
 .. _`python-2.7.14-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.14150-pdb-stackless.zip
