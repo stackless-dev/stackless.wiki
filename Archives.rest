@@ -10,6 +10,7 @@ If for some reason, you are not able to obtain the source code from the
 you can download it directly from here:
 
 - Python 3.6.4: `stackless-364-export.tar.xz`_ (16.4 MB) (md5_ 8970e694ed5c1a49247fd54137b6b862)
+- Python 3.5.5: `stackless-355-export.tar.xz`_ (14.8 MB) (md5_ 97cb144d13359a72653d9e84a13c82ce)
 - Python 3.5.4: `stackless-354-export.tar.xz`_ (14.8 MB) (md5_ 97979d9585e4f193dfa9085454f3a6d9)
 - Python 3.5.3: `stackless-353-export.tar.xz`_ (14.7 MB) (md5_ 3ef8934abfcd2a753eb4ed06b1cc35b6)
 - Python 3.4.7: `stackless-347-export.tar.xz`_ (14.0 MB) (md5_ d02c0ec83c36ae1f7d8883062c41f2a2)
@@ -286,6 +287,7 @@ These binary snapshots are the frozen stable status for Python 2.2:
 
 .. _md5: MD5
 .. _`stackless-364-export.tar.xz`: http://www.stackless.com/binaries/stackless-364-export.tar.xz
+.. _`stackless-355-export.tar.xz`: http://www.stackless.com/binaries/stackless-355-export.tar.xz
 .. _`stackless-354-export.tar.xz`: http://www.stackless.com/binaries/stackless-354-export.tar.xz
 .. _`stackless-353-export.tar.xz`: http://www.stackless.com/binaries/stackless-353-export.tar.xz
 .. _`stackless-347-export.tar.xz`: http://www.stackless.com/binaries/stackless-347-export.tar.xz
