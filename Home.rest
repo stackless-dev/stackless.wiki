@@ -2,10 +2,6 @@
 About Stackless
 ===============
 
-.. note:: The development of Stackless has been moved to 
-   https://github.com/stackless-dev/stackless. The wiki remains here,
-   until someone has time to migrate it too. Volunteers are welcome.
-
 
 An introduction for newcomers
 =============================
