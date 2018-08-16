@@ -76,8 +76,13 @@ Installers
 - Python 3.5.4 x86 webinstall: `stackless-3.5.4-webinstall.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-webinstall.exe>`_ (930328 Byte) (md5_ 52e218b026738da2915b8d13af416e25)
 - Python 3.5.4 x86-64: `stackless-3.5.4-amd64.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-amd64.exe>`_ (30079814 Byte) (md5_ c72e100abbf97a0b2f5ca4949806efef)
 - Python 3.5.4 x86-64 webinstall: `stackless-3.5.4-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.5.4/stackless-3.5.4-amd64-webinstall.exe>`_ (955681 Byte) (md5_ d32ac58b9d048d1c217eb56dd0d5ab46)
-- Python 2.7.15: `python-2.7.15-stackless.msi`_ (19.4 MB) (md5_ dcbe82871a22e4976df90fe70d2975a2)
+- Python 2.7.15: `python-2.7.15-stackless.msi`_ (19.4 MB) (md5_ dcbe82871a22e4976df90fe70d2975a2) 
+  *This installer uses the same upgrade code as the regular 32bit C-Python 2.7 installer. Therefore this installer
+  will replace a 32bit C-Python 2.7 installation (and vice-versa).*
+
 - Python 2.7.15 amd64: `python-2.7.15.amd64-stackless.msi`_ (20.3 MB) (md5_ 0ba14af1cfde24b208d95fe0da76f75c)
+  *This installer uses the same upgrade code as the regular 64bit C-Python 2.7 installer. Therefore this installer
+  will replace a 64bit C-Python 2.7 installation (and vice-versa).*
 
 Debug Files for *.msi-Installers
 
