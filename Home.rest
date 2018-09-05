@@ -75,8 +75,8 @@ for information on how to use Stackless:
 
     Older versions: 
     `3.3.7 <http://stackless.readthedocs.org/en/v3.3.7-slp/>`_,
-    `3.4.7 <http://stackless.readthedocs.io/en/v3.4.7-slp/>`_,
-    `3.5.4 <http://stackless.readthedocs.io/en/v3.5.4-slp/>`_
+    `3.4.9 <http://stackless.readthedocs.io/en/v3.4.9-slp/>`_,
+    `3.5.6 <http://stackless.readthedocs.io/en/v3.5.6-slp/>`_
   - The tutorial "`Introduction to Concurrent Programming with Stackless Python`_",
     written by Grant Olson. [*]_
   - The mailing list archives_.
