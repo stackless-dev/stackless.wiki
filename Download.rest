@@ -11,7 +11,7 @@ If for some reason, you are not able to obtain the source
 code from the appropriate branch in the `Git repository <https://github.com/stackless-dev/stackless>`_
 repository, you can download it directly from here:
 
-- Python 3.6.4: `stackless-364-export.tar.xz`_ (16.4 MB) (md5_ 8970e694ed5c1a49247fd54137b6b862)
+- Python 3.6.6: `stackless-366-export.tar.xz`_ (16.6 MB) (md5_ c01c976bcba70510621c6c16f65c4128)
 - Python 3.5.6: `stackless-356-export.tar.xz`_ (14.9 MB) (md5_ 16b0c2319eb1aa8da1aae917e84e0680)
 - Python 2.7.15: `stackless-2715-export.tar.xz`_ (12.2 MB) (md5_ a9d7bba02333e4c88d9c5066db05ce48)
 
@@ -68,10 +68,10 @@ C-Python, if you choose the "Install just for me" option.
 Installers
 ~~~~~~~~~~
 
-- Python 3.6.4 x86: `stackless-3.6.4.exe <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4.exe>`_ (30651554 Byte) (md5_ 7b4828d55f0f7602c9000f2d469a4266)
-- Python 3.6.4 x86 webinstall: `stackless-3.6.4-webinstall.exe <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4-webinstall.exe>`_ (1276451 Byte) (md5_ a2fd71e3c6b5478c58adf6a6f2694c14)
-- Python 3.6.4 x86-64: `stackless-3.6.4-amd64.exe <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4-amd64.exe>`_ (31706656 Byte) (md5_ da2a263b1e1fc9a1ee3861c9bb86006f)
-- Python 3.6.4 x86-64 webinstall: `stackless-3.6.4-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4-amd64-webinstall.exe>`_ (1302736 Byte) (md5_ 28602fb9f86e917ba6ff64dbaa899718)
+- Python 3.6.6 x86: `stackless-3.6.6.exe <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6.exe>`_ (30884870 Byte) (md5_ 70bd75512d3414b25b9debd5628a4d92)
+- Python 3.6.6 x86 webinstall: `stackless-3.6.6-webinstall.exe <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-webinstall.exe>`_ (1275432 Byte) (md5_ f97c68f6ec7142ab99b9e2c6c56837d1)
+- Python 3.6.6 x86-64: `stackless-3.6.6-amd64.exe <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-amd64.exe>`_ (31923012 Byte) (md5_ 8d71fe702e92415e3b94771c9b53433c)
+- Python 3.6.6 x86-64 webinstall: `stackless-3.6.6-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-amd64-webinstall.exe>`_ (1301662 Byte) (md5_ 92e2335261d9b388b90e3f9644b0b83a)
 - Python 2.7.15: `python-2.7.15-stackless.msi`_ (19.4 MB) (md5_ dcbe82871a22e4976df90fe70d2975a2) 
   *This installer uses the same upgrade code as the regular 32bit C-Python 2.7 installer. Therefore this installer
   will replace a 32bit C-Python 2.7 installation (and vice-versa).*
@@ -88,8 +88,8 @@ Debug Files for *.msi-Installers
 Embeddable Zip Files
 ~~~~~~~~~~~~~~~~~~~~
 
-- Python 3.6.4 x86: `stackless-3.6.4-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4-embed-win32.zip>`_ (6318269 Byte) (md5_ a4be914025fb9ccafbbcd855e483332d)
-- Python 3.6.4 x86-64: `stackless-3.6.4-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4-embed-amd64.zip>`_ (6998787 Byte) (md5_ 06990b39accb85f30060bc87f7fce70b)
+- Python 3.6.6 x86: `stackless-3.6.6-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-embed-win32.zip>`_ (6367961 Byte) (md5_ c9aa8d7dd3aab89703fd8c7b54ebcc23)
+- Python 3.6.6 x86-64: `stackless-3.6.6-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-embed-amd64.zip>`_ (7034352 Byte) (md5_ 120996fb7a0033909e93ab9f0dfbf8ce)
 
 PyPI Installer
 --------------
@@ -122,7 +122,7 @@ or::
 
 
 .. _md5: MD5
-.. _`stackless-364-export.tar.xz`: http://www.stackless.com/binaries/stackless-364-export.tar.xz
+.. _`stackless-366-export.tar.xz`: http://www.stackless.com/binaries/stackless-366-export.tar.xz
 .. _`stackless-356-export.tar.xz`: http://www.stackless.com/binaries/stackless-356-export.tar.xz
 .. _`stackless-2715-export.tar.xz`: http://www.stackless.com/binaries/stackless-2715-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
