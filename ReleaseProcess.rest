@@ -86,10 +86,10 @@ How to Compile for Windows - v3.5.x and newer
 First make sure that you can compile Stackless Python. Follow the instructions in PCBuild\\readme.txt. Then build a release. Follow the instructions in Tools\\msi\\README.txt. Clean your sandbox and run::
 
    > cd Tools\msi
-   > buildrelease.bat --out \some\temporary\dir --skip-nuget
+   > buildrelease.bat --skip-nuget
 
-Then test the installers in \\some\\temporary\\dir. If they are OK, upload them. Log into stackless.com and create the version-directory /var/www/stackless/binaries/MSI/$VERSION_NUMBER. VERSION_NUMBER is something like "3.5.4". Then add your ssh-key for stackless.com to Pageant, make sure that the command ```gpg2 -ba```
-uses the intended signing-key and run::
+Then test the installers in PCbuild\\amd64\\en-us and PCbuild\\win32\\en-us. If they are OK, upload them. Log into stackless.com and create the version-directory /var/www/stackless/binaries/MSI/$VERSION_NUMBER. VERSION_NUMBER is something like "3.5.4". Then add your ssh-key for stackless.com to Pageant, make sure that the command ``gpg2 -ba``
+uses the intended signing-key (hint: create a copy of ``~/.gnupg``, set the environment variable ``GNUPGHOME`` to the copy and edit ``%GNUPGHOME%\\gpg.conf``) and run::
 
    > uploadrelease.bat --host stackless.com --user root --target /var/www/stackless/binaries/MSI --skip-purge
 
