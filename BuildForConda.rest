@@ -39,7 +39,7 @@ This documentation assumes, that you are familiar with the
 `Conda build instructions <https://conda.io/docs/building/recipe.html>`_.
 
 Because the Stackless ``python`` package is a drop in replacement for the ``python`` package from Continuum, it is very important to use a build procedure, that creates a comparable result. Fortunately Continuum publishes build instructions on GitHub. The project `github.com/ContinuumIO/anaconda-recipes <https://github.com/ContinuumIO/anaconda-recipes>`_ contains `instructions in README.md <https://github.com/ContinuumIO/anaconda-recipes/blob/master/README.md>`_ and the recipes for Python (subdirectories ``python-X.Y``).
-I forked `github.com/akruis/anaconda-recipes <https://github.com/ContinuumIO/anaconda-recipes>`_ and modified the recipe for Python 2.7 to use Stackless Python 2.7. The `modified recipe <https://github.com/akruis/anaconda-recipes/tree/stackless/python-2.7>`_ is in the new branch stackless. Once Stackless has moved to github too (see issue #118), we create repository, that belongs to the Stackless project.
+I forked `github.com/stackless-dev/stackless27-anaconda-recipe <https://github.com/stackless-dev/stackless27-anaconda-recipe>`_ and modified the recipe for Python 2.7 to use Stackless Python 2.7. The `modified recipe <https://github.com/stackless-dev/stackless27-anaconda-recipe/tree/stackless/python-2.7>`_ is in the new branch stackless.
 
 Building on Linux
 '''''''''''''''''
