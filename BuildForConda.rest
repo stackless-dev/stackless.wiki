@@ -5,23 +5,13 @@ The most important ready to use Python distribution of today is probably
 `Anaconda <https://www.continuum.io/anaconda-overview>`_
 or its little cousin `Miniconda <https://conda.io/miniconda.html>`_, which is a subset of Anaconda. I'll use the term :dfn:`Conda` to refer to both of them. The vendor of Conda is `Continuum Analytics, Inc. <https://www.continuum.io/>`_.
 
-A Conda installation contains *packages*. Packages come from *channels*. The channel ``defaults`` provides official packages from the vendor. It is possible use other channels to provide additional packages like Stackless. For Stackless two channels are relevant:
+A Conda installation contains *packages*. Packages come from *channels*. The channel ``defaults`` provides official packages from the vendor. It is possible use other channels to provide additional packages like Stackless. Stackless uses the channel `stackless <https://anaconda.org/stackless>`_. It provides a package named ``python``, that contains Stackless-Python and replaces the package 'python' from channel ``defaults``.
 
-#. The channel `stackless <https://anaconda.org/stackless>`_
+Before you can use Stackless Python you must add the channel `stackless <https://anaconda.org/stackless>`_ to your Conda environment.::
 
-   It provides a package named ``python``, that contains Stackless-Python and replaces the 
-   package 'python' from channel ``defaults``.
+    conda --add channels stackless
 
-#. The channel `conda-forge <https://anaconda.org/conda-forge>`_
-
-   It provides over 2000 packages build by the community project 
-   `CONDA-FORGE <https://conda-forge.github.io/>`_. Everybody can contribute build recipes to this project.
-   If the recipe gets accepted, the build infrastructure of CONDA-FORGE will build and publish the
-   resulting packages. CONDA-FORGE provides its own ``python`` packages.
-   Currently we try to get a recipe for Stackless accepted 
-   (`pull request <https://github.com/conda-forge/python-feedstock/pull/131>`_).
-
-If you add least one of these channels to your Conda environment, you can use Stackless-Python in your Conda-environment. Because the Stackless Python must be used instead of the regular C-Python, the 
+Because the Stackless Python must be used instead of the regular C-Python, the 
 `Conda feature mechanism <https://conda.io/docs/building/meta-yaml.html#id2>`_ 
 is used to select the Stackless ``python`` package over the regular ``python`` package. This mechanism requires two packages: a Conda (meta-) package tracks a feature with a certain name. This causes the Conda package
 manager to prefer packages which provide the feature over packages without the feature.
@@ -38,50 +28,31 @@ Building the package `python <https://anaconda.org/stackless/python>`_
 This documentation assumes, that you are familiar with the 
 `Conda build instructions <https://conda.io/docs/building/recipe.html>`_.
 
-Because the Stackless ``python`` package is a drop in replacement for the ``python`` package from Continuum, it is very important to use a build procedure, that creates a comparable result. Fortunately Continuum publishes build instructions on GitHub. The project `github.com/ContinuumIO/anaconda-recipes <https://github.com/ContinuumIO/anaconda-recipes>`_ contains `instructions in README.md <https://github.com/ContinuumIO/anaconda-recipes/blob/master/README.md>`_ and the recipes for Python (subdirectories ``python-X.Y``).
-I forked `github.com/stackless-dev/stackless27-anaconda-recipe <https://github.com/stackless-dev/stackless27-anaconda-recipe>`_ and modified the recipe for Python 2.7 to use Stackless Python 2.7. The `modified recipe <https://github.com/stackless-dev/stackless27-anaconda-recipe/tree/stackless/python-2.7>`_ is in the new branch stackless.
+Because the Stackless ``python`` package is a drop in replacement for the ``python`` package from Continuum, it is very important to use a build procedure, that creates a comparable result. Fortunately Continuum publishes build instructions on GitHub. The project `AnacondaRecipes/python-feedstock <https://github.com/AnacondaRecipes/python-feedstock>`_ contains the recipes for their official Python packages. Each Python version has its own branch.
+I forked `AnacondaRecipes/python-feedstock <https://github.com/AnacondaRecipes/python-feedstock>`_ as 
+`stackless-dev/anaconda-python-feedstock <https://github.com/stackless-dev/anaconda-python-feedstock>`_ and modified the recipes to use Stackless Python. Additionally I added a build script ``build_stackless.sh``. Stackless branch names have the suffix ``-slp`` (i.e. ``master-2.7-slp``).
 
 Building on Linux
 '''''''''''''''''
 
-I used a docker host and followed the instructions from Continuum to set up the container. I extracted the
-shell scripts from `build64.zip <https://github.com/ContinuumIO/docker-images/blob/master/conda_builder_linux/build64.zip>`_. Then I run the following commands::
+You need a host with a recent miniconda installation. Build steps:
 
-    $ git clone https://github.com/akruis/anaconda-recipes.git
-    $ ( cd anaconda-recipes && git checkout stackless )
-    $ start the container, mount the recipe dir
-    $ ./start_cpp98*.sh -v anaconda-recipes/python-2.7:/home/dev/code
-    The container should start with a bash shell
-    $ conda config --set add_pip_as_python_dependency False
-    $ conda config --add channels stackless
-    $ conda update --all --yes
-    The next command builds the recipe
-    $ conda build code
-    Upload the result to anaconda.org/stackless
-    $ anaconda login --username stackless
-    $ anaconda upload /opt/miniconda/conda-bld/linux-64/python-2.7.13-stackless_0.tar.bz2
+1. Activate miniconda;
+2. check out the appropriate branch from 
+   `stackless-dev/anaconda-python-feedstock <https://github.com/stackless-dev/anaconda-python-feedstock>`_
+3. Run the build script: ``$ ./build_stackless.sh``
 
+It downloads dependencies and sources and builds the python package in ``$CONDA_PREFIX/conda-bld/$ARCH/``.
+You can use the command ``anaconda upload`` to upload the created package into the anaconda cloud.
 
 Building on Windows
 '''''''''''''''''''
 
-#. Get a suitable build host with VS2008 installed
-#. Install/unpack the Stackless MSI installer as ``\Pythons\2.7.13-32-slp`` for 32bit Stackless 2.7.13
-   or ``\Pythons\2.7.13-64-slp`` for 64bit Stackless 2.7.13.
-#. Install Miniconda2 (either 32bit or 64bit for building a 32/64 package)
-#. Update conda and install the following conda packages::
-    
-   > conda update --all --yes
-   > conda install anaconda-client conda-build cio-bt
+Fortunately the process is exactly the same as on Linux. But you need additional Software:
 
-#. Get the recipe::
+1. Microsoft Visual Studio 2015 Professional (or any other version that supports PGO)
+2. Microsoft Visual Studio 2008 (only for Stackless version 2.7)
+3. Windows 10 SDK (ver. 10.0.15063.468) available from https://developer.microsoft.com/en-us/windows/downloads/sdk-archive
+4. Git for Windows
 
-   > git clone https://github.com/akruis/anaconda-recipes.git
-   > cd anaconda-recipes
-   > git checkout stackless
-
-#. Build the recipe::
-
-   > conda build python-2.7
-
-#. Upload the result to anaconda.org/stackless
+Use the git-bash to run ``build_stackless.sh``.
