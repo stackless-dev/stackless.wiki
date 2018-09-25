@@ -56,3 +56,29 @@ Fortunately the process is exactly the same as on Linux. But you need additional
 4. Git for Windows
 
 Use the git-bash to run ``build_stackless.sh``.
+
+Testing
+'''''''
+
+As a smoke test I install and test the Python extension package `bitarray <https://pypi.org/project/bitarray/>`_. It contains a C-extension and a test suite. The package is available as a precompiled conda package as well as a source only package on PyPi.
+
+Commands used to test::
+
+    #!/bin/bash
+    ver="3.6"  # or whatever your version is
+    command -v conda || exit 1
+    conda_dir="$(dirname "$(command -v conda)")"
+    conda remove --yes --all --name testenv
+    conda create --yes --name testenv
+    . "$conda_dir/activate" testenv
+    conda config --env --add channels stackless
+    conda install --yes stackless python="$ver" bitarray
+    python -c "import stackless, bitarray; bitarray.test()"
+    conda uninstall --yes bitarray
+    conda install --yes pip
+    python -m pip install -U pip
+    python -m pip install --no-binary :all: bitarray
+    python -c "import stackless, bitarray; bitarray.test()"
+    . "$conda_dir/deactivate"
+    conda remove --yes --all --name testenv
+    #
