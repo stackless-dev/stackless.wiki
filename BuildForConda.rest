@@ -57,6 +57,15 @@ Fortunately the process is exactly the same as on Linux. But you need additional
 
 Use the git-bash to run ``build_stackless.sh``.
 
+Building for MacOS
+''''''''''''''''''
+
+I don't have a Mac. Therefore I use `Travis CI <https://travis-ci.com/stackless-dev/anaconda-python-feedstock>`_
+to build the osx-64 packets. Make sure, that the file ``.travis.yml`` of the appropriate branch from 
+`stackless-dev/anaconda-python-feedstock <https://github.com/stackless-dev/anaconda-python-feedstock>`_
+is up to date and then trigger a build of that branch using the Travis GUI. Make sure, that the resulting package does not yet exist on Anaconda.org. Otherwise the upload fails. (Intentionally disabled builds on every push.) 
+
+
 Testing
 '''''''
 
