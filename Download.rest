@@ -48,8 +48,10 @@ a look at `Miniconda <https://conda.io/miniconda.html>`_.
 Mac OS X users
 --------------
 
-.. note::
-   We need volunteers to build Stackless for macOS.
+Note: **We need volunteers to build and develop Stackless for macOS.**
+
+The best way to get a current Stackless 2.7 is to use the Anaconda package. Unfortunately, 
+recent Stackless 3.x versions do not work on macOS. See issue `#173 <https://github.com/stackless-dev/stackless/issues/173>`_.
 
 - Python 3.4.2: `stackless-3.4.2-macosx10.8-2015-02-15.dmg`_ (20.2 MB) (md5_ 769ee269e7df0eafb06afdd60391920a)
 
