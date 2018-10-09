@@ -64,30 +64,41 @@ I don't have a Mac. Therefore I use `Travis CI <https://travis-ci.com/stackless-
 to build the osx-64 packets. Make sure, that the file ``.travis.yml`` of the appropriate branch from 
 `stackless-dev/anaconda-python-feedstock <https://github.com/stackless-dev/anaconda-python-feedstock>`_
 is up to date and then trigger a build of that branch using the Travis GUI. Make sure, that the resulting package does not yet exist on Anaconda.org. Otherwise the upload fails. (Intentionally disabled builds on every push.) 
-
+The uploaded package has the `label <https://docs.anaconda.com/anaconda-cloud/glossary/#label>`_ "test". 
+To install it use the command
+``conda install --channel stackless/label/test python=VERSION``. If the package is ok, 
+set the label to "main" in the `anaconda UI <https://anaconda.org/stackless/python/files>`_.
 
 Testing
 '''''''
 
-As a smoke test I install and test the Python extension package `bitarray <https://pypi.org/project/bitarray/>`_. It contains a C-extension and a test suite. The package is available as a precompiled conda package as well as a source only package on PyPi.
+As a smoke test I install and test `stackless-testsuite <https://github.com/stackless-dev/stackless-testsuite>`_ 
+and the Python extension package `bitarray <https://pypi.org/project/bitarray/>`_. 
+It contains a C-extension and a test suite. The package is available as a precompiled conda package as well as a source only package on PyPi.
 
 Commands used to test::
 
     #!/bin/bash
     ver="3.6"  # or whatever your version is
+    # Setup of the test environment
     command -v conda || exit 1
     conda_dir="$(dirname "$(command -v conda)")"
     conda remove --yes --all --name testenv
     conda create --yes --name testenv
     . "$conda_dir/activate" testenv
     conda config --env --add channels stackless
-    conda install --yes stackless python="$ver" bitarray
-    python -c "import stackless, bitarray; bitarray.test()"
-    conda uninstall --yes bitarray
+    conda install --yes stackless python="$ver"
     conda install --yes pip
     python -m pip install -U pip
+    # Tests start here
+    python -m pip install git+https://github.com/stackless-dev/stackless-testsuite.git
+    python -m unittest discover -v stackless_testsuite
+    conda install --yes bitarray
+    python -c "import stackless, bitarray; bitarray.test()"
+    conda uninstall --yes bitarray
     python -m pip install --no-binary :all: bitarray
     python -c "import stackless, bitarray; bitarray.test()"
+    # Cleanup
     . "$conda_dir/deactivate"
     conda remove --yes --all --name testenv
     #
