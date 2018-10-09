@@ -66,7 +66,7 @@ to build the osx-64 packets. Make sure, that the file ``.travis.yml`` of the app
 is up to date and then trigger a build of that branch using the Travis GUI. Make sure, that the resulting package does not yet exist on Anaconda.org. Otherwise the upload fails. (Intentionally disabled builds on every push.) 
 The uploaded package has the `label <https://docs.anaconda.com/anaconda-cloud/glossary/#label>`_ "test". 
 To install it use the command
-``conda install --channel stackless/label/test python=VERSION``. If the package is ok, 
+``conda install --channel stackless/label/test python=$ver``. If the package is ok, 
 set the label to "main" in the `anaconda UI <https://anaconda.org/stackless/python/files>`_.
 
 Testing
@@ -82,12 +82,13 @@ Commands used to test::
     ver="3.6"  # or whatever your version is
     # Setup of the test environment
     command -v conda || exit 1
-    conda_dir="$(dirname "$(command -v conda)")"
+    conda_dir="$(dirname "$(which conda)")"
     conda remove --yes --all --name testenv
     conda create --yes --name testenv
     . "$conda_dir/activate" testenv
     conda config --env --add channels stackless
-    conda install --yes stackless python="$ver"
+    conda install --yes stackless
+    conda install --yes python="$ver"  # or: conda install --yes --channel stackless/label/test python="$ver"
     conda install --yes pip
     python -m pip install -U pip
     # Tests start here
