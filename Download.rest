@@ -11,6 +11,7 @@ If for some reason, you are not able to obtain the source
 code from the appropriate branch in the `Git repository <https://github.com/stackless-dev/stackless>`_
 repository, you can download it directly from here:
 
+- Python 3.7.2: `stackless-372-export.tar.xz`_ (16.5 MB) (md5_ be83e607028b1a40bb1e813f8b35b3ba)
 - Python 3.6.6: `stackless-366-export.tar.xz`_ (16.6 MB) (md5_ c01c976bcba70510621c6c16f65c4128)
 - Python 3.5.6: `stackless-356-export.tar.xz`_ (14.9 MB) (md5_ 16b0c2319eb1aa8da1aae917e84e0680)
 - Python 2.7.15: `stackless-2715-export.tar.xz`_ (12.2 MB) (md5_ a9d7bba02333e4c88d9c5066db05ce48)
@@ -124,6 +125,7 @@ or::
 
 
 .. _md5: MD5
+.. _`stackless-372-export.tar.xz`: http://www.stackless.com/binaries/stackless-372-export.tar.xz
 .. _`stackless-366-export.tar.xz`: http://www.stackless.com/binaries/stackless-366-export.tar.xz
 .. _`stackless-356-export.tar.xz`: http://www.stackless.com/binaries/stackless-356-export.tar.xz
 .. _`stackless-2715-export.tar.xz`: http://www.stackless.com/binaries/stackless-2715-export.tar.xz
