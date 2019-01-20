@@ -71,10 +71,10 @@ C-Python, if you choose the "Install just for me" option.
 Installers
 ~~~~~~~~~~
 
-- Python 3.6.6 x86: `stackless-3.6.6.exe <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6.exe>`_ (30884870 Byte) (md5_ 70bd75512d3414b25b9debd5628a4d92)
-- Python 3.6.6 x86 webinstall: `stackless-3.6.6-webinstall.exe <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-webinstall.exe>`_ (1275432 Byte) (md5_ f97c68f6ec7142ab99b9e2c6c56837d1)
-- Python 3.6.6 x86-64: `stackless-3.6.6-amd64.exe <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-amd64.exe>`_ (31923012 Byte) (md5_ 8d71fe702e92415e3b94771c9b53433c)
-- Python 3.6.6 x86-64 webinstall: `stackless-3.6.6-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-amd64-webinstall.exe>`_ (1301662 Byte) (md5_ 92e2335261d9b388b90e3f9644b0b83a)
+- Python 3.7.2 x86: `stackless-3.7.2.exe <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2.exe>`_ (25414448 Byte) (md5_ 168b919dadb42585f1f82638ec85b815)
+- Python 3.7.2 x86 webinstall: `stackless-3.7.2-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-webinstall.exe>`_ (1307216 Byte) (md5_ 48d9684fa2ad9b30631b4e6c7017eb81)
+- Python 3.7.2 x86-64: `stackless-3.7.2-amd64.exe <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-amd64.exe>`_ (26178579 Byte) (md5_ aa8c6e851cfbe0c0e72c7440abc7bb12)
+- Python 3.7.2 x86-64 webinstall: `stackless-3.7.2-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-amd64-webinstall.exe>`_ (1344869 Byte) (md5_ beb9f4214b1765cd84369c81221041a8)
 - Python 2.7.15: `python-2.7.15-stackless.msi`_ (19.4 MB) (md5_ dcbe82871a22e4976df90fe70d2975a2) 
   *This installer uses the same upgrade code as the regular 32bit C-Python 2.7 installer. Therefore this installer
   will replace a 32bit C-Python 2.7 installation (and vice-versa).*
@@ -91,8 +91,8 @@ Debug Files for *.msi-Installers
 Embeddable Zip Files
 ~~~~~~~~~~~~~~~~~~~~
 
-- Python 3.6.6 x86: `stackless-3.6.6-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-embed-win32.zip>`_ (6367961 Byte) (md5_ c9aa8d7dd3aab89703fd8c7b54ebcc23)
-- Python 3.6.6 x86-64: `stackless-3.6.6-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-embed-amd64.zip>`_ (7034352 Byte) (md5_ 120996fb7a0033909e93ab9f0dfbf8ce)
+- Python 3.7.2 x86: `stackless-3.7.2-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-embed-win32.zip>`_ (6532060 Byte) (md5_ 0af0f741fd1779c44646b7600c14496a)
+- Python 3.7.2 x86-64: `stackless-3.7.2-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-embed-amd64.zip>`_ (7026715 Byte) (md5_ 3195d9f41612749fb51888cae5101f82)
 
 PyPI Installer
 --------------
