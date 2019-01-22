@@ -12,6 +12,8 @@ you can download it directly from here:
 - Python 3.7.2: `stackless-372-export.tar.xz`_ (16.5 MB) (md5_ be83e607028b1a40bb1e813f8b35b3ba)
 - Python 3.7.1: `stackless-371-export.tar.xz`_ (16.4 MB) (md5_ 176bb4bf2fc3f7d17b2bf1f618141626)
 - Python 3.7.0: `stackless-370-export.tar.xz`_ (16.4 MB) (md5_ d4cadc90598f354064705108d72490a0)
+- Python 3.6.8: `stackless-368-export.tar.xz`_ (16.6 MB) (md5_ f5e398432f8958310566106efbc90703)
+- Python 3.6.7: `stackless-367-export.tar.xz`_ (16.6 MB) (md5_ af46b2d6ff6530779fa3a38748583322)
 - Python 3.6.6: `stackless-366-export.tar.xz`_ (16.6 MB) (md5_ c01c976bcba70510621c6c16f65c4128)
 - Python 3.6.5: `stackless-365-export.tar.xz`_ (16.5 MB) (md5_ 3004771e99e9fed4bf35c34048334777)
 - Python 3.6.4: `stackless-364-export.tar.xz`_ (16.4 MB) (md5_ 8970e694ed5c1a49247fd54137b6b862)
@@ -92,6 +94,7 @@ Documentation
   html	        stackless-python-2.7.2-docs-html.zip_	      6.9 Mb	     3d8015ff8459286e2f780c7db7d77fb5
   html	        stackless-python-2.7.2-docs-html.tar.bz2_     4.2 Mb	     d95fa0a4369711070766615ae0a7a993
   chm                      python372sl.chm_                  8231337 Byte    d3dba54283d482bfc4c4ba619d9cd077
+  chm                      python368sl.chm_                  7989427 Byte    749bd25d2b9b6d4aa38bf5595b2f7f89
   chm                      python366sl.chm_                  8219727 Byte    9f4bbd61fc3b38ec36069600cf0220b1
   chm                      python364sl.chm_                  8159313 Byte    0a81c5a2a9976363d6770b38a20597f8
   chm                      python354sl.chm_                  7644783 Byte    bf24ceb1fc1fc5ed7d2d82fbd22efec4
@@ -152,6 +155,10 @@ Installers
 - Python 3.7.2 x86 webinstall: `stackless-3.7.2-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-webinstall.exe>`_ (1307216 Byte) (md5_ 48d9684fa2ad9b30631b4e6c7017eb81)
 - Python 3.7.2 x86-64: `stackless-3.7.2-amd64.exe <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-amd64.exe>`_ (26178579 Byte) (md5_ aa8c6e851cfbe0c0e72c7440abc7bb12)
 - Python 3.7.2 x86-64 webinstall: `stackless-3.7.2-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-amd64-webinstall.exe>`_ (1344869 Byte) (md5_ beb9f4214b1765cd84369c81221041a8)
+- Python 3.6.8 x86: `stackless-3.6.8.exe <http://www.stackless.com/binaries/MSI/3.6.8/stackless-3.6.8.exe>`_ (31037683 Byte) (md5_ 3b599c0f83d16fd8c8600221aad44a81)
+- Python 3.6.8 x86 webinstall: `stackless-3.6.8-webinstall.exe <http://www.stackless.com/binaries/MSI/3.6.8/stackless-3.6.8-webinstall.exe>`_ (1278634 Byte) (md5_ 4174ccb900d3dbfd50b60e6c486c4160)
+- Python 3.6.8 x86-64: `stackless-3.6.8-amd64.exe <http://www.stackless.com/binaries/MSI/3.6.8/stackless-3.6.8-amd64.exe>`_ (31992432 Byte) (md5_ 5295e9e532ea4b42a1fb8be384639b6e)
+- Python 3.6.8 x86-64 webinstall: `stackless-3.6.8-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.6.8/stackless-3.6.8-amd64-webinstall.exe>`_ (1313720 Byte) (md5_ 7700f38b258c81f057009935918ecd54)
 - Python 3.6.6 x86: `stackless-3.6.6.exe <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6.exe>`_ (30884870 Byte) (md5_ 70bd75512d3414b25b9debd5628a4d92)
 - Python 3.6.6 x86 webinstall: `stackless-3.6.6-webinstall.exe <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-webinstall.exe>`_ (1275432 Byte) (md5_ f97c68f6ec7142ab99b9e2c6c56837d1)
 - Python 3.6.6 x86-64: `stackless-3.6.6-amd64.exe <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-amd64.exe>`_ (31923012 Byte) (md5_ 8d71fe702e92415e3b94771c9b53433c)
@@ -231,6 +238,8 @@ Embeddable zip files
 
 - Python 3.7.2 x86: `stackless-3.7.2-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-embed-win32.zip>`_ (6532060 Byte) (md5_ 0af0f741fd1779c44646b7600c14496a)
 - Python 3.7.2 x86-64: `stackless-3.7.2-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-embed-amd64.zip>`_ (7026715 Byte) (md5_ 3195d9f41612749fb51888cae5101f82)
+- Python 3.6.8 x86: `stackless-3.6.8-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.6.8/stackless-3.6.8-embed-win32.zip>`_ (6523029 Byte) (md5_ c2d182d71958b5a466b0531f370cef7b)
+- Python 3.6.8 x86-64: `stackless-3.6.8-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.6.8/stackless-3.6.8-embed-amd64.zip>`_ (7062274 Byte) (md5_ 8f7566c65d6c28e65f6c4c1bfcfa64a5)
 - Python 3.6.6 x86: `stackless-3.6.6-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-embed-win32.zip>`_ (6367961 Byte) (md5_ c9aa8d7dd3aab89703fd8c7b54ebcc23)
 - Python 3.6.6 x86-64: `stackless-3.6.6-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.6.6/stackless-3.6.6-embed-amd64.zip>`_ (7034352 Byte) (md5_ 120996fb7a0033909e93ab9f0dfbf8ce)
 - Python 3.6.4 x86: `stackless-3.6.4-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.6.4/stackless-3.6.4-embed-win32.zip>`_ (6318269 Byte) (md5_ a4be914025fb9ccafbbcd855e483332d)
@@ -317,6 +326,8 @@ These binary snapshots are the frozen stable status for Python 2.2:
 .. _`stackless-372-export.tar.xz`: http://www.stackless.com/binaries/stackless-372-export.tar.xz
 .. _`stackless-371-export.tar.xz`: http://www.stackless.com/binaries/stackless-371-export.tar.xz
 .. _`stackless-370-export.tar.xz`: http://www.stackless.com/binaries/stackless-370-export.tar.xz
+.. _`stackless-368-export.tar.xz`: http://www.stackless.com/binaries/stackless-368-export.tar.xz
+.. _`stackless-367-export.tar.xz`: http://www.stackless.com/binaries/stackless-367-export.tar.xz
 .. _`stackless-366-export.tar.xz`: http://www.stackless.com/binaries/stackless-366-export.tar.xz
 .. _`stackless-365-export.tar.xz`: http://www.stackless.com/binaries/stackless-365-export.tar.xz
 .. _`stackless-364-export.tar.xz`: http://www.stackless.com/binaries/stackless-364-export.tar.xz
@@ -391,6 +402,7 @@ These binary snapshots are the frozen stable status for Python 2.2:
 .. _`stackless-python-2.7.2-docs-html.zip`: http://www.stackless.com/binaries/doc/stackless-python-2.7.2-docs-html.zip
 .. _`stackless-python-2.7.2-docs-html.tar.bz2`: http://www.stackless.com/binaries/doc/stackless-python-2.7.2-docs-html.tar.bz2
 .. _`python372sl.chm`: http://www.stackless.com/binaries/MSI/3.7.2/python372sl.chm
+.. _`python368sl.chm`: http://www.stackless.com/binaries/MSI/3.6.8/python368sl.chm
 .. _`python366sl.chm`: http://www.stackless.com/binaries/MSI/3.6.6/python366sl.chm
 .. _`python364sl.chm`: http://www.stackless.com/binaries/MSI/3.6.4/python364sl.chm
 .. _`python354sl.chm`: http://www.stackless.com/binaries/MSI/3.5.4/python354sl.chm
