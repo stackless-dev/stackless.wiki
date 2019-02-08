@@ -23,7 +23,7 @@ Binaries
 Anaconda
 --------
 
-If you use the marvellous Python distribution `Anaconda <https://www.continuum.io/anaconda-overview>`_
+If you use the marvellous Python distribution `Anaconda <https://www.anaconda.com/>`_
 or `Miniconda <https://conda.io/miniconda.html>`_ you can install Stackless-Python from the 
 `anaconda.org channel stackless <https://anaconda.org/stackless>`_. 
 
@@ -36,7 +36,7 @@ or `Miniconda <https://conda.io/miniconda.html>`_ you can install Stackless-Pyth
    $ conda install stackless
 
 The package "stackless" utilises the 
-`conda feature mechanism <https://conda.io/docs/building/meta-yaml.html#id2>`_ 
+`conda feature mechanism <https://conda.io/projects/conda-build/en/latest/source/features.html>`_ 
 to replace the regular C-Python by Stackless-Python.
 
 Unix and Linux users
@@ -53,12 +53,6 @@ Note: **We need volunteers to build and develop Stackless for macOS.**
 
 The best way to get a current Stackless 2.7 is to use the Anaconda package. Unfortunately, 
 recent Stackless 3.x versions do not work on macOS. See issue `#173 <https://github.com/stackless-dev/stackless/issues/173>`_.
-
-- Python 3.4.2: `stackless-3.4.2-macosx10.8-2015-02-15.dmg`_ (20.2 MB) (md5_ 769ee269e7df0eafb06afdd60391920a)
-
-- Python 2.7.9: `stackless-2.7.9-macosx10.7-2015-02-08.dmg`_ (22.1 MB) (md5_ 340e5a6a0dc3a22fb0860f37f5c5365f)
-
-These installers replace your existing Python installation.  Note that Stackless should work exactly like standard Python, if the Stackless functionality is not used.
 
 Microsoft Windows users
 -----------------------
@@ -130,8 +124,6 @@ or::
 .. _`stackless-356-export.tar.xz`: http://www.stackless.com/binaries/stackless-356-export.tar.xz
 .. _`stackless-2715-export.tar.xz`: http://www.stackless.com/binaries/stackless-2715-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
-.. _`stackless-3.4.2-macosx10.8-2015-02-15.dmg` : http://www.stackless.com/binaries/stackless-3.4.2-macosx10.8-2015-02-15.dmg
-.. _`stackless-2.7.9-macosx10.7-2015-02-08.dmg` : http://www.stackless.com/binaries/stackless-2.7.9-macosx10.7-2015-02-08.dmg
 
 .. _`python-2.7.15-stackless.msi` : http://www.stackless.com/binaries/python-2.7.15150-stackless.msi
 .. _`python-2.7.15.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.15150.amd64-stackless.msi
