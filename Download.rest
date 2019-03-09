@@ -69,18 +69,18 @@ Installers
 - Python 3.7.2 x86 webinstall: `stackless-3.7.2-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-webinstall.exe>`_ (1307216 Byte) (md5_ 48d9684fa2ad9b30631b4e6c7017eb81)
 - Python 3.7.2 x86-64: `stackless-3.7.2-amd64.exe <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-amd64.exe>`_ (26178579 Byte) (md5_ aa8c6e851cfbe0c0e72c7440abc7bb12)
 - Python 3.7.2 x86-64 webinstall: `stackless-3.7.2-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-amd64-webinstall.exe>`_ (1344869 Byte) (md5_ beb9f4214b1765cd84369c81221041a8)
-- Python 2.7.15: `python-2.7.15-stackless.msi`_ (19.4 MB) (md5_ dcbe82871a22e4976df90fe70d2975a2) 
+- Python 2.7.16: `python-2.7.16-stackless.msi`_ (19.6 MB) (md5_ 766d8ee73fce13d8c6ecc1dc92a92989)
   *This installer uses the same upgrade code as the regular 32bit C-Python 2.7 installer. Therefore this installer
   will replace a 32bit C-Python 2.7 installation (and vice-versa).*
 
-- Python 2.7.15 amd64: `python-2.7.15.amd64-stackless.msi`_ (20.3 MB) (md5_ 0ba14af1cfde24b208d95fe0da76f75c)
+- Python 2.7.16 amd64: `python-2.7.16.amd64-stackless.msi`_ ( MB) (md5_ f46074416ff8df4bd15f97e64b8253a2)
   *This installer uses the same upgrade code as the regular 64bit C-Python 2.7 installer. Therefore this installer
   will replace a 64bit C-Python 2.7 installation (and vice-versa).*
 
 Debug Files for *.msi-Installers
 
-- Python 2.7.15: `python-2.7.15-pdb-stackless.zip`_ (24.9 MB) (md5_ 247e1984288ec8f6f1ce35f63e0d0fde)
-- Python 2.7.15 amd64: `python-2.7.15.amd64-pdb-stackless.zip`_ (23.6 MB) (md5_ 79a629c08a284962e48746f039b1da7e)
+- Python 2.7.16: `python-2.7.16-pdb-stackless.zip`_ (25.0 MB) (md5_ f9998d5868506677318682e81df9d52f)
+- Python 2.7.16 amd64: `python-2.7.16.amd64-pdb-stackless.zip`_ (23.6 MB) (md5_ d34b126f23f5ad60eca93bff257611b9)
 
 Embeddable Zip Files
 ~~~~~~~~~~~~~~~~~~~~
@@ -125,7 +125,7 @@ or::
 .. _`stackless-2716-export.tar.xz`: http://www.stackless.com/binaries/stackless-2716-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
 
-.. _`python-2.7.15-stackless.msi` : http://www.stackless.com/binaries/python-2.7.15150-stackless.msi
-.. _`python-2.7.15.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.15150.amd64-stackless.msi
-.. _`python-2.7.15-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.15150-pdb-stackless.zip
-.. _`python-2.7.15.amd64-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.15150.amd64-pdb-stackless.zip
+.. _`python-2.7.16-stackless.msi` : http://www.stackless.com/binaries/python-2.7.16150-stackless.msi
+.. _`python-2.7.16.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.16150.amd64-stackless.msi
+.. _`python-2.7.16-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.16150-pdb-stackless.zip
+.. _`python-2.7.16.amd64-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.16150.amd64-pdb-stackless.zip
