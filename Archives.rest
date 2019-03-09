@@ -44,6 +44,7 @@ you can download it directly from here:
 - Python 3.1: `stackless-31-export.tar.bz2`_ (9.8 MB) (md5_ 6aefb63fd1e7b59d31f2d84bf25652df)
 - Python 3.0.1: `stackless-301-export.tar.bz2`_ (9.4 MB) (md5_ 50dfc94a4f9a90c31e5d35b334561718)
 - Python 3.0: `stackless-30-export.tar.bz2`_ (9.1 MB) (md5_ a09bb0b5470bac15121ce3dbeb14c324)
+- Python 2.7.16: `stackless-2716-export.tar.xz`_ (12.3 MB) (md5_ 63cc3ed0679441f1073743cb4902c801)
 - Python 2.7.15: `stackless-2715-export.tar.xz`_ (12.2 MB) (md5_ a9d7bba02333e4c88d9c5066db05ce48)
 - Python 2.7.15: `stackless-2715-export.tar.bz2`_ (14.2 MB) (md5_ 636123695af4c4dff0f5ec8edb23d2d4)
 - Python 2.7.14: `stackless-2714-export.tar.xz`_ (12.1 MB) (md5_ 739fce11a059da5b150f631d22b3dfbd)
@@ -358,6 +359,7 @@ These binary snapshots are the frozen stable status for Python 2.2:
 .. _`stackless-31-export.tar.bz2`: http://www.stackless.com/binaries/stackless-31-export.tar.bz2
 .. _`stackless-301-export.tar.bz2`: http://www.stackless.com/binaries/stackless-301-export.tar.bz2
 .. _`stackless-30-export.tar.bz2`: http://www.stackless.com/binaries/stackless-30-export.tar.bz2
+.. _`stackless-2716-export.tar.xz`: http://www.stackless.com/binaries/stackless-2716-export.tar.xz
 .. _`stackless-2715-export.tar.xz`: http://www.stackless.com/binaries/stackless-2715-export.tar.xz
 .. _`stackless-2715-export.tar.bz2`: http://www.stackless.com/binaries/stackless-2715-export.tar.bz2
 .. _`stackless-2714-export.tar.xz`: http://www.stackless.com/binaries/stackless-2714-export.tar.xz
