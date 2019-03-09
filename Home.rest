@@ -72,7 +72,7 @@ for information on how to use Stackless:
   - The documentation:
     `3.7.2 <http://stackless.readthedocs.io/en/v3.7.2-slp/>`_,
     `3.6.8 <http://stackless.readthedocs.io/en/v3.6.8-slp/>`_ and 
-    `2.7.15 <http://stackless.readthedocs.org/en/v2.7.15-slp/>`_
+    `2.7.16 <http://stackless.readthedocs.org/en/v2.7.16-slp/>`_
 
     Older versions: 
     `3.3.7 <http://stackless.readthedocs.org/en/v3.3.7-slp/>`_,
