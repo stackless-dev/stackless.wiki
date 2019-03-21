@@ -17,10 +17,12 @@ you can download it directly from here:
 - Python 3.6.6: `stackless-366-export.tar.xz`_ (16.6 MB) (md5_ c01c976bcba70510621c6c16f65c4128)
 - Python 3.6.5: `stackless-365-export.tar.xz`_ (16.5 MB) (md5_ 3004771e99e9fed4bf35c34048334777)
 - Python 3.6.4: `stackless-364-export.tar.xz`_ (16.4 MB) (md5_ 8970e694ed5c1a49247fd54137b6b862)
+- Python 3.5.7: `stackless-357-export.tar.xz`_ (14.8 MB) (md5_ c6799c0ba41ac43d685d62251b5dda20)
 - Python 3.5.6: `stackless-356-export.tar.xz`_ (14.9 MB) (md5_ 16b0c2319eb1aa8da1aae917e84e0680)
 - Python 3.5.5: `stackless-355-export.tar.xz`_ (14.8 MB) (md5_ 97cb144d13359a72653d9e84a13c82ce)
 - Python 3.5.4: `stackless-354-export.tar.xz`_ (14.8 MB) (md5_ 97979d9585e4f193dfa9085454f3a6d9)
 - Python 3.5.3: `stackless-353-export.tar.xz`_ (14.7 MB) (md5_ 3ef8934abfcd2a753eb4ed06b1cc35b6)
+- Python 3.4.10: `stackless-3410-export.tar.xz`_ (14.1 MB) (md5_ 6dd6bd75f4721676171708f34daf0678)
 - Python 3.4.9: `stackless-349-export.tar.xz`_ (14.1 MB) (md5_ 07c3d9e108f51650110c9bfaa59cff13)
 - Python 3.4.8: `stackless-348-export.tar.xz`_ (14.1 MB) (md5_ 7a4f05e70faba97b9046d0236199607a)
 - Python 3.4.7: `stackless-347-export.tar.xz`_ (14.0 MB) (md5_ d02c0ec83c36ae1f7d8883062c41f2a2)
@@ -336,10 +338,12 @@ These binary snapshots are the frozen stable status for Python 2.2:
 .. _`stackless-366-export.tar.xz`: http://www.stackless.com/binaries/stackless-366-export.tar.xz
 .. _`stackless-365-export.tar.xz`: http://www.stackless.com/binaries/stackless-365-export.tar.xz
 .. _`stackless-364-export.tar.xz`: http://www.stackless.com/binaries/stackless-364-export.tar.xz
+.. _`stackless-357-export.tar.xz`: http://www.stackless.com/binaries/stackless-357-export.tar.xz
 .. _`stackless-356-export.tar.xz`: http://www.stackless.com/binaries/stackless-356-export.tar.xz
 .. _`stackless-355-export.tar.xz`: http://www.stackless.com/binaries/stackless-355-export.tar.xz
 .. _`stackless-354-export.tar.xz`: http://www.stackless.com/binaries/stackless-354-export.tar.xz
 .. _`stackless-353-export.tar.xz`: http://www.stackless.com/binaries/stackless-353-export.tar.xz
+.. _`stackless-3410-export.tar.xz`: http://www.stackless.com/binaries/stackless-3410-export.tar.xz
 .. _`stackless-349-export.tar.xz`: http://www.stackless.com/binaries/stackless-349-export.tar.xz
 .. _`stackless-348-export.tar.xz`: http://www.stackless.com/binaries/stackless-348-export.tar.xz
 .. _`stackless-347-export.tar.xz`: http://www.stackless.com/binaries/stackless-347-export.tar.xz
