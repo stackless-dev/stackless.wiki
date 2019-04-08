@@ -83,7 +83,8 @@ Use the script `stackless/Stackless/Tools/create_source_archive.sh <https://bitb
 How to Compile for Windows - v3.5.x and newer
 ---------------------------------------------
 
-First make sure that you can compile Stackless Python. Follow the instructions in PCBuild\\readme.txt. Then build a release. Follow the instructions in Tools\\msi\\README.txt. Clean your sandbox and run::
+First make sure that you can compile Stackless Python. Follow the instructions in PCBuild\\readme.txt. Then build a release. Follow the instructions in Tools\\msi\\README.txt. (Make sure, "py" executes a python 3.6, that is writeable
+by you. And set the environment variables PYTHON and SPHINXBUILD.) Clean your sandbox and run::
 
    > cd Tools\msi
    > buildrelease.bat --skip-nuget
