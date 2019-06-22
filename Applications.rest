@@ -7,6 +7,8 @@ Stackless has been applied in a commercial context by:
 
   "When embarking on the creation of EVE Online, a single shared persistent world we realized two things: We could not given constraints of time and commercial reality do this in a compiled language and we needed innovative concurrency control for such a large scale shared state simulation across tens of thousands of CPUs (EVE Clients included). After many experiments with various combination of existing scripting languages and NT fibers we arrived at Stackless Python. Stackless Python offered us the power of Python coupled with a vastly superior concurrency control mechanism over anything we had seen before, first as continuations and later with an innovative channel based API. CCP's commercial success today is built on the single decision of selecting Stackless Python as our foundation." -- Hilmar Veigar Petursson, CEO of CCP Games.
 
+  There is a talk from Kristján Valur Jónsson: `Stackless Python in EVE <https://slideplayer.com/slide/8123277/>`_ .
+
 - `Sylphis3D <http://devnet.sylphis3d.com/>`_
 
   A 3D game engine with design around the concepts of Stackless Python. Stackless is used as more than a scripting language. Most of the engine (except the renderer and physics simulation) is coded in Stackless Python, making heavy use of tasklets to create a very dynamic, easy to follow and powerful gameplay definition framework.
