@@ -9,6 +9,7 @@ If for some reason, you are not able to obtain the source code from the
 `Git <https://github.com/stackless-dev/stackless>`_ repository,
 you can download it directly from here:
 
+- Python 3.7.4: `stackless-374-export.tar.xz`_ (16.6 MB) (md5_ fbcacd59d592eefca5b2abc22f823f86)
 - Python 3.7.3: `stackless-373-export.tar.xz`_ (16.5 MB) (md5_ f699ba365d433ce8e07b17ae07aeb96f)
 - Python 3.7.2: `stackless-372-export.tar.xz`_ (16.5 MB) (md5_ be83e607028b1a40bb1e813f8b35b3ba)
 - Python 3.7.1: `stackless-371-export.tar.xz`_ (16.4 MB) (md5_ 176bb4bf2fc3f7d17b2bf1f618141626)
@@ -98,6 +99,7 @@ Documentation
   html	      stackless-python-2.7.4rc2-docs-html.tar.bz2_    4.2 Mb	     010e550871543ef7163a184c46993061
   html	        stackless-python-2.7.2-docs-html.zip_	      6.9 Mb	     3d8015ff8459286e2f780c7db7d77fb5
   html	        stackless-python-2.7.2-docs-html.tar.bz2_     4.2 Mb	     d95fa0a4369711070766615ae0a7a993
+  chm                      python374sl.chm_                  8278689 Byte    1f9606dd957c9824ca8c1bd59fef3b98
   chm                      python373sl.chm_                  8237007 Byte    102601e1f81957a3794b2a17630f954a
   chm                      python372sl.chm_                  8231337 Byte    d3dba54283d482bfc4c4ba619d9cd077
   chm                      python368sl.chm_                  7989427 Byte    749bd25d2b9b6d4aa38bf5595b2f7f89
@@ -157,6 +159,10 @@ as regular C-Python. Therefore you can't install them alongside regular C-Python
 Installers
 ~~~~~~~~~~
 
+- Python 3.7.4 x86: `stackless-3.7.4.exe <http://www.stackless.com/binaries/MSI/3.7.4/stackless-3.7.4.exe>`_ (25739929 Byte) (md5_ efe060deac74715aa1cb18d7efda34f6)
+- Python 3.7.4 x86 webinstall: `stackless-3.7.4-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.4/stackless-3.7.4-webinstall.exe>`_ (1307046 Byte) (md5_ b6988e0436c64425802ba31bc21b87d5)
+- Python 3.7.4 x86-64: `stackless-3.7.4-amd64.exe <http://www.stackless.com/binaries/MSI/3.7.4/stackless-3.7.4-amd64.exe>`_ (26760712 Byte) (md5_ 4c624918c4d8515b9fd282fde4428b0f)
+- Python 3.7.4 x86-64 webinstall: `stackless-3.7.4-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.4/stackless-3.7.4-amd64-webinstall.exe>`_ (1344656 Byte) (md5_ fd122c86579ab690fe68f2ac8b1c47de)
 - Python 3.7.3 x86: `stackless-3.7.3.exe <http://www.stackless.com/binaries/MSI/3.7.3/stackless-3.7.3.exe>`_ (25489840 Byte) (md5_ 9ffbc5aaab41b5e0b529648edd4cf051)
 - Python 3.7.3 x86 webinstall: `stackless-3.7.3-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.3/stackless-3.7.3-webinstall.exe>`_ (1307151 Byte) (md5_ c48eba6783ac1155979973bfdfa4b5e6)
 - Python 3.7.3 x86-64: `stackless-3.7.3-amd64.exe <http://www.stackless.com/binaries/MSI/3.7.3/stackless-3.7.3-amd64.exe>`_ (26247718 Byte) (md5_ e3e2664b1fbc13ffebc4ebba2db38107)
@@ -250,6 +256,8 @@ Binary Snapshots
 
 Embeddable zip files
 
+- Python 3.7.4 x86: `stackless-3.7.4-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.7.4/stackless-3.7.4-embed-win32.zip>`_ (6692882 Byte) (md5_ 080c1dd9b85480ec7f24d46789c57cae)
+- Python 3.7.4 x86-64: `stackless-3.7.4-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.7.4/stackless-3.7.4-embed-amd64.zip>`_ (7448194 Byte) (md5_ cace0746ac4884cb29ae571b5af660b2)
 - Python 3.7.3 x86: `stackless-3.7.3-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.7.3/stackless-3.7.3-embed-win32.zip>`_ (6476215 Byte) (md5_ bc6e7caae2cfe6dd8be3009550229075)
 - Python 3.7.3 x86-64: `stackless-3.7.3-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.7.3/stackless-3.7.3-embed-amd64.zip>`_ (6964604 Byte) (md5_ 6ef55ece004d5090d5ce5fe5749e10d6)
 - Python 3.7.2 x86: `stackless-3.7.2-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.7.2/stackless-3.7.2-embed-win32.zip>`_ (6532060 Byte) (md5_ 0af0f741fd1779c44646b7600c14496a)
@@ -339,6 +347,7 @@ These binary snapshots are the frozen stable status for Python 2.2:
 - `python2.2.dll for Win32 debug`_ (md5_ 4b7d7f97e4bb8c4a60f56503ed5a4b8d)
 
 .. _md5: MD5
+.. _`stackless-374-export.tar.xz`: http://www.stackless.com/binaries/stackless-374-export.tar.xz
 .. _`stackless-373-export.tar.xz`: http://www.stackless.com/binaries/stackless-373-export.tar.xz
 .. _`stackless-372-export.tar.xz`: http://www.stackless.com/binaries/stackless-372-export.tar.xz
 .. _`stackless-371-export.tar.xz`: http://www.stackless.com/binaries/stackless-371-export.tar.xz
@@ -422,6 +431,7 @@ These binary snapshots are the frozen stable status for Python 2.2:
 .. _`stackless-python-2.7.4rc2-docs-html.tar.bz2`: http://www.stackless.com/binaries/doc/stackless-python-2.7.4rc2-docs-html.tar.bz2
 .. _`stackless-python-2.7.2-docs-html.zip`: http://www.stackless.com/binaries/doc/stackless-python-2.7.2-docs-html.zip
 .. _`stackless-python-2.7.2-docs-html.tar.bz2`: http://www.stackless.com/binaries/doc/stackless-python-2.7.2-docs-html.tar.bz2
+.. _`python374sl.chm`: http://www.stackless.com/binaries/MSI/3.7.4/python374sl.chm
 .. _`python373sl.chm`: http://www.stackless.com/binaries/MSI/3.7.3/python373sl.chm
 .. _`python372sl.chm`: http://www.stackless.com/binaries/MSI/3.7.2/python372sl.chm
 .. _`python368sl.chm`: http://www.stackless.com/binaries/MSI/3.6.8/python368sl.chm
