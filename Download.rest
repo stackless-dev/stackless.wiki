@@ -13,7 +13,7 @@ repository, you can download it directly from here:
 
 - Python 3.7.5: `stackless-375-export.tar.xz`_ (16.7 MB) (md5_ 87981966abea886f0e9d6e7850d88e05)
 - Python 3.6.9: `stackless-369-export.tar.xz`_ (16.6 MB) (md5_ c123c6291e717775f607368e25785657)
-- Python 2.7.16: `stackless-2716-export.tar.xz`_ (12.3 MB) (md5_ 63cc3ed0679441f1073743cb4902c801)
+- Python 2.7.17: `stackless-2717-export.tar.xz`_ (12.4 MB) (md5_ 9dceb8cda42390208238dfea80b604db)
 
 
 Binaries
@@ -120,7 +120,7 @@ or::
 .. _md5: MD5
 .. _`stackless-375-export.tar.xz`: http://www.stackless.com/binaries/stackless-375-export.tar.xz
 .. _`stackless-369-export.tar.xz`: http://www.stackless.com/binaries/stackless-369-export.tar.xz
-.. _`stackless-2716-export.tar.xz`: http://www.stackless.com/binaries/stackless-2716-export.tar.xz
+.. _`stackless-2717-export.tar.xz`: http://www.stackless.com/binaries/stackless-2717-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
 
 .. _`python-2.7.16-stackless.msi` : http://www.stackless.com/binaries/python-2.7.16150-stackless.msi
