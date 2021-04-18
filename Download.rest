@@ -12,7 +12,7 @@ code from the appropriate branch in the `Git repository <https://github.com/stac
 repository, you can download it directly from here:
 
 - Python 3.7.5: `stackless-375-export.tar.xz`_ (16.7 MB) (md5_ 87981966abea886f0e9d6e7850d88e05)
-- Python 3.6.9: `stackless-369-export.tar.xz`_ (16.6 MB) (md5_ c123c6291e717775f607368e25785657)
+- Python 3.6.13: `stackless-3613-export.tar.xz`_ (16.6 MB) (md5_ 3abfb2e918ce623366023871ac117dd4)
 
 
 Binaries
@@ -75,5 +75,5 @@ Embeddable Zip Files
 
 .. _md5: MD5
 .. _`stackless-375-export.tar.xz`: http://www.stackless.com/binaries/stackless-375-export.tar.xz
-.. _`stackless-369-export.tar.xz`: http://www.stackless.com/binaries/stackless-369-export.tar.xz
+.. _`stackless-3613-export.tar.xz`: http://www.stackless.com/binaries/stackless-3613-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
