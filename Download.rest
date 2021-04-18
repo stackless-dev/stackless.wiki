@@ -13,7 +13,6 @@ repository, you can download it directly from here:
 
 - Python 3.7.5: `stackless-375-export.tar.xz`_ (16.7 MB) (md5_ 87981966abea886f0e9d6e7850d88e05)
 - Python 3.6.9: `stackless-369-export.tar.xz`_ (16.6 MB) (md5_ c123c6291e717775f607368e25785657)
-- Python 2.7.17: `stackless-2717-export.tar.xz`_ (12.4 MB) (md5_ 9dceb8cda42390208238dfea80b604db)
 
 
 Binaries
@@ -50,8 +49,6 @@ Mac OS X users
 
 Note: **We need volunteers to build and develop Stackless for macOS.**
 
-The best way to get a current Stackless 2.7 is to use the Anaconda package. Unfortunately, 
-recent Stackless 3.x versions do not work on macOS. See issue `#173 <https://github.com/stackless-dev/stackless/issues/173>`_.
 
 Microsoft Windows users
 -----------------------
@@ -68,18 +65,6 @@ Installers
 - Python 3.7.5 x86 webinstall: `stackless-3.7.5-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-webinstall.exe>`_ (1307132 Byte) (md5_ 505ba40c6459f4af409b3d1e028fda0f)
 - Python 3.7.5 x86-64: `stackless-3.7.5-amd64.exe <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-amd64.exe>`_ (26857280 Byte) (md5_ f85ecddb2f4d83990ad764bd7c5c8aa8)
 - Python 3.7.5 x86-64 webinstall: `stackless-3.7.5-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-amd64-webinstall.exe>`_ (1344776 Byte) (md5_ e1f5f4d23ecfb1c7f1a40722a34f272e)
-- Python 2.7.16: `python-2.7.16-stackless.msi`_ (19.6 MB) (md5_ 766d8ee73fce13d8c6ecc1dc92a92989)
-  *This installer uses the same upgrade code as the regular 32bit C-Python 2.7 installer. Therefore this installer
-  will replace a 32bit C-Python 2.7 installation (and vice-versa).*
-
-- Python 2.7.16 amd64: `python-2.7.16.amd64-stackless.msi`_ ( MB) (md5_ f46074416ff8df4bd15f97e64b8253a2)
-  *This installer uses the same upgrade code as the regular 64bit C-Python 2.7 installer. Therefore this installer
-  will replace a 64bit C-Python 2.7 installation (and vice-versa).*
-
-Debug Files for *.msi-Installers
-
-- Python 2.7.16: `python-2.7.16-pdb-stackless.zip`_ (25.0 MB) (md5_ f9998d5868506677318682e81df9d52f)
-- Python 2.7.16 amd64: `python-2.7.16.amd64-pdb-stackless.zip`_ (23.6 MB) (md5_ d34b126f23f5ad60eca93bff257611b9)
 
 Embeddable Zip Files
 ~~~~~~~~~~~~~~~~~~~~
@@ -87,43 +72,8 @@ Embeddable Zip Files
 - Python 3.7.5 x86: `stackless-3.7.5-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-embed-win32.zip>`_ (6696971 Byte) (md5_ 45e53047661961a1034d3af2a3165db8)
 - Python 3.7.5 x86-64: `stackless-3.7.5-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-embed-amd64.zip>`_ (7445178 Byte) (md5_ d211549e0feaeeecddcd6b35034d10bd)
 
-PyPI Installer
---------------
-
-.. warning::
-   This installer is now deprecated, because
-
-   * it is not compatible with newer Linux distributions
-   * it depends on a misfeature of the ancient distutils
-   * `Miniconda <https://conda.io/miniconda.html>`_ provides a better alternative
-
-.. note::
-   On Debian based system the pip installer needs to compile some missing modules. Therefore you need to
-   install various development packages. See https://bitbucket.org/akruis/slp-installer/issue/5.
-
-If you are using Python 2.7.x (x>=3) on Linux amd64 or Windows you can use the
-PyPI `stackless-python <https://pypi.python.org/pypi/stackless-python>`_ installer.
-It works with `pip <https://pypi.python.org/pypi/pip>`_ or
-``easyinstall`` from `distribute <https://pypi.python.org/pypi/distribute>`_ or
-`setuptools <https://pypi.python.org/pypi/setuptools>`_.
-It is compatible with `virtualenv <https://pypi.python.org/pypi/virtualenv>`_.
-Simply run::
-
-   > pip install stackless-python
-
-or::
-
-   > easy_install stackless-python
-
-
 
 .. _md5: MD5
 .. _`stackless-375-export.tar.xz`: http://www.stackless.com/binaries/stackless-375-export.tar.xz
 .. _`stackless-369-export.tar.xz`: http://www.stackless.com/binaries/stackless-369-export.tar.xz
-.. _`stackless-2717-export.tar.xz`: http://www.stackless.com/binaries/stackless-2717-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
-
-.. _`python-2.7.16-stackless.msi` : http://www.stackless.com/binaries/python-2.7.16150-stackless.msi
-.. _`python-2.7.16.amd64-stackless.msi` : http://www.stackless.com/binaries/python-2.7.16150.amd64-stackless.msi
-.. _`python-2.7.16-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.16150-pdb-stackless.zip
-.. _`python-2.7.16.amd64-pdb-stackless.zip` : http://www.stackless.com/binaries/python-2.7.16150.amd64-pdb-stackless.zip
