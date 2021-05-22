@@ -11,44 +11,12 @@ If for some reason, you are not able to obtain the source
 code from the appropriate branch in the `Git repository <https://github.com/stackless-dev/stackless>`_
 repository, you can download it directly from here:
 
-- Python 3.7.5: `stackless-375-export.tar.xz`_ (16.7 MB) (md5_ 87981966abea886f0e9d6e7850d88e05)
+- Python 3.7.9: `stackless-379-export.tar.xz`_ (16.8 MB) (md5_ 1cdfd3eda4b0efd7e8435a63eea9c4a2)
 - Python 3.6.13: `stackless-3613-export.tar.xz`_ (16.6 MB) (md5_ 3abfb2e918ce623366023871ac117dd4)
 
 
 Binaries
 ========
-
-Anaconda
---------
-
-If you use the marvellous Python distribution `Anaconda <https://www.anaconda.com/>`_
-or `Miniconda <https://conda.io/miniconda.html>`_ you can install Stackless-Python from the 
-`anaconda.org channel stackless <https://anaconda.org/stackless>`_. 
-
-#. Add the channel to your configuration::
-
-   $ conda config --add channels stackless
-
-#. Add the (meta-) package "stackless"::
-
-   $ conda install stackless
-
-The package "stackless" utilises the 
-`conda feature mechanism <https://conda.io/projects/conda-build/en/latest/source/features.html>`_ 
-to replace the regular C-Python by Stackless-Python.
-
-Unix and Linux users
---------------------
-
-Please use the source code to compile your own copy of Stackless Python or have
-a look at `Miniconda <https://conda.io/miniconda.html>`_.
-
-
-Mac OS X users
---------------
-
-Note: **We need volunteers to build and develop Stackless for macOS.**
-
 
 Microsoft Windows users
 -----------------------
@@ -72,8 +40,39 @@ Embeddable Zip Files
 - Python 3.7.5 x86: `stackless-3.7.5-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-embed-win32.zip>`_ (6696971 Byte) (md5_ 45e53047661961a1034d3af2a3165db8)
 - Python 3.7.5 x86-64: `stackless-3.7.5-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-embed-amd64.zip>`_ (7445178 Byte) (md5_ d211549e0feaeeecddcd6b35034d10bd)
 
+Unix and Linux users
+--------------------
+
+Please use the source code to compile your own copy of Stackless Python.
+
+
+Mac OS X users
+--------------
+
+Note: **We need volunteers to build and develop Stackless for macOS.**
+
+
+Anaconda
+--------
+
+If you use the marvellous Python distribution `Anaconda <https://www.anaconda.com/>`_
+or `Miniconda <https://conda.io/miniconda.html>`_ you can install older versions of Stackless-Python from the 
+`anaconda.org channel stackless <https://anaconda.org/stackless>`_. 
+
+#. Add the channel to your configuration::
+
+   $ conda config --add channels stackless
+
+#. Add the (meta-) package "stackless"::
+
+   $ conda install stackless
+
+The package "stackless" utilises the 
+`conda feature mechanism <https://conda.io/projects/conda-build/en/latest/source/features.html>`_ 
+to replace the regular C-Python by Stackless-Python.
+
 
 .. _md5: MD5
-.. _`stackless-375-export.tar.xz`: http://www.stackless.com/binaries/stackless-375-export.tar.xz
+.. _`stackless-379-export.tar.xz`: http://www.stackless.com/binaries/stackless-379-export.tar.xz
 .. _`stackless-3613-export.tar.xz`: http://www.stackless.com/binaries/stackless-3613-export.tar.xz
 .. _`packstack.org`: http://packstack.org/stackless/
