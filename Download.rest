@@ -29,16 +29,16 @@ C-Python, if you choose the "Install just for me" option.
 Installers
 ~~~~~~~~~~
 
-- Python 3.7.5 x86: `stackless-3.7.5.exe <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5.exe>`_ (25863069 Byte) (md5_ d6ff6ec46f01f2259ca1db2c734ecf8d)
-- Python 3.7.5 x86 webinstall: `stackless-3.7.5-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-webinstall.exe>`_ (1307132 Byte) (md5_ 505ba40c6459f4af409b3d1e028fda0f)
-- Python 3.7.5 x86-64: `stackless-3.7.5-amd64.exe <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-amd64.exe>`_ (26857280 Byte) (md5_ f85ecddb2f4d83990ad764bd7c5c8aa8)
-- Python 3.7.5 x86-64 webinstall: `stackless-3.7.5-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-amd64-webinstall.exe>`_ (1344776 Byte) (md5_ e1f5f4d23ecfb1c7f1a40722a34f272e)
+- Python 3.7.9 x86: `stackless-3.7.9.exe <http://www.stackless.com/binaries/MSI/3.7.9/stackless-3.7.9.exe>`_ (26072841 Byte) (md5_ 83f4baffd8c3cd436200a776eab9e8d3)
+- Python 3.7.9 x86 webinstall: `stackless-3.7.9-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.9/stackless-3.7.9-webinstall.exe>`_ (1307268 Byte) (md5_ 86501ef162c032a58d6b1de2d21424a3)
+- Python 3.7.9 x86-64: `stackless-3.7.9-amd64.exe <http://www.stackless.com/binaries/MSI/3.7.9/stackless-3.7.9-amd64.exe>`_ (27081933 Byte) (md5_ 5cf6cb597e90f9d6c2eaad8869f15ac1)
+- Python 3.7.9 x86-64 webinstall: `stackless-3.7.9-amd64-webinstall.exe <http://www.stackless.com/binaries/MSI/3.7.9/stackless-3.7.9-amd64-webinstall.exe>`_ (1344818 Byte) (md5_ 0d094237fadd710444c89d84c7b90f19)
 
 Embeddable Zip Files
 ~~~~~~~~~~~~~~~~~~~~
 
-- Python 3.7.5 x86: `stackless-3.7.5-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-embed-win32.zip>`_ (6696971 Byte) (md5_ 45e53047661961a1034d3af2a3165db8)
-- Python 3.7.5 x86-64: `stackless-3.7.5-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.7.5/stackless-3.7.5-embed-amd64.zip>`_ (7445178 Byte) (md5_ d211549e0feaeeecddcd6b35034d10bd)
+- Python 3.7.9 x86: `stackless-3.7.9-embed-win32.zip <http://www.stackless.com/binaries/MSI/3.7.9/stackless-3.7.9-embed-win32.zip>`_ (6722701 Byte) (md5_ 40f6cbcb5dc4307e283611637f3cc99c)
+- Python 3.7.9 x86-64: `stackless-3.7.9-embed-amd64.zip <http://www.stackless.com/binaries/MSI/3.7.9/stackless-3.7.9-embed-amd64.zip>`_ (7487414 Byte) (md5_ d0c08a00275da11837370a4b66d8725d)
 
 Unix and Linux users
 --------------------
