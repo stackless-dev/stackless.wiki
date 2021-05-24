@@ -46,6 +46,8 @@ Windows 32bit, Windows 64bit and OSX Tests
 Prepare the release
 -------------------
 
+#. Build documentation for the tip of the branch on readthedocs.org. Sometimes readthedocs.org changes
+   the build environment and we must update our configuration file `.readthedocs.yml` accordingly. See issues #210 and #252 for examples.
 #. Update Stackless/changelog.txt: add the release date, add missing changes.
 #. Tag the release.
 #. Push to bitbucket.
