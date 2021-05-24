@@ -70,8 +70,8 @@ There are currently five main places that you can look
 for information on how to use Stackless:
 
   - The documentation:
-    `3.7.5 <http://stackless.readthedocs.io/en/v3.7.5-slp/>`_ and
-    `3.6.9 <http://stackless.readthedocs.io/en/v3.6.9-slp/>`_
+    `3.7.9 <http://stackless.readthedocs.io/en/v3.7.9-slp/>`_ and
+    `3.6.13 <http://stackless.readthedocs.io/en/v3.6.13-slp/>`_
 
     Older versions: 
     `3.3.7 <http://stackless.readthedocs.org/en/v3.3.7-slp/>`_,
