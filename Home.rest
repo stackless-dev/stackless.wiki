@@ -159,7 +159,7 @@ Spanish Inquisition.
 
 .. [*] The original site is offline, the link points to a copy at the `Internet Archive Wayback Machine`_.
 
-.. _Examples : https://bitbucket.org/stackless-dev/stacklessexamples/overview
+.. _Examples : https://github.com/stackless-dev/stacklessexamples
 
 .. The original site is no longer available: http://www.grant-olson.net/python/intro-to-stackless-python
 .. _`Introduction to Concurrent Programming with Stackless Python` : http://web.archive.org/web/20071001004937/http://members.verizon.net/olsongt/stackless/why_stackless.html
