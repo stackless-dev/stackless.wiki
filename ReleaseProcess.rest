@@ -47,10 +47,10 @@ Prepare the release
 -------------------
 
 #. Build documentation for the tip of the branch on readthedocs.org. Sometimes readthedocs.org changes
-   the build environment and we must update our configuration file `.readthedocs.yml` accordingly. See issues #210 and #252 for examples.
+   the build environment and we must update our configuration file `.readthedocs.yaml` accordingly. See issue #259, #252 and #210 for examples.
 #. Update Stackless/changelog.txt: add the release date, add missing changes.
 #. Tag the release.
-#. Push to bitbucket.
+#. Push to github.
 #. Generate a tarball using Anselm's zip archive generation script in ``stackless/Stackless/Tools/create_source_archive.sh``. See below for details.
 #. Upload to stackless.com/binaries/.
 #. Find someone to generate the 32 & 64 bit msi installers. Anselm can do that.
@@ -66,7 +66,7 @@ Details
 How to Create a Stackless Python Source Code Archive
 ----------------------------------------------------
 
-Unfortunately it is not enough to simply run ``hg archive ...``. The reason is, that the archive contains a
+Unfortunately it is not enough to simply run ``git archive ...``. The reason is, that the archive contains a
 few generated files together with their source files:
 
 * ``Include/Python-ast.h``
