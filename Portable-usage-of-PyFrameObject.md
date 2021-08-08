@@ -1,4 +1,8 @@
-Stackless Python is API and ABI compatible with corresponding versions of C-Python, but undocumented implementation details are not compatible. One important difference is the C structure `PyFrameObject`. In Stackless, it contains one additional field and the order of fields differs slightly. Some extension modules and Python compilers need to set up frames. Here is a demo how to access the fields of PyFrameObject in a portable way. It is a minimal, Python extension module.
+Stackless Python is API and ABI compatible with corresponding versions of C-Python, but undocumented implementation details are not always compatible.
+
+**Starting with version 3.8 Stackless-Python uses the same C structure `PyFrameObject` as regular C-Python (See issue [270](https://github.com/stackless-dev/stackless/issues/270)). Therefore the following documentation applies to Stackless Python up and including version 3.7 only.**
+
+One important difference is the C structure `PyFrameObject`. In Stackless, it contains one additional field and the order of fields differs slightly. Some extension modules and Python compilers need to set up frames. Here is a demo how to access the fields of PyFrameObject in a portable way. It is a minimal, Python extension module.
 
 ```
 #include <Python.h>
