@@ -9,6 +9,7 @@ If for some reason, you are not able to obtain the source code from the
 `Git <https://github.com/stackless-dev/stackless>`_ repository,
 you can download it directly from here:
 
+- Python 3.8.1: `stackless-381-export.tar.xz`_ (17.3 MB) (md5_ 49133593bd0dce78ade0362aa1783454)
 - Python 3.8.0: `stackless-380-export.tar.xz`_ (17.3 MB) (md5_ fc44bd710f69e5d322395605a13110da)
 - Python 3.7.8: `stackless-378-export.tar.xz`_ (16.8 MB) (md5_ d952b7e251736b8f19a0027feae2b2e6)
 - Python 3.7.7: `stackless-377-export.tar.xz`_ (16.7 MB) (md5_ 6977964335dbd38dbf290ff8754c3e9b)
@@ -374,6 +375,7 @@ These binary snapshots are the frozen stable status for Python 2.2:
 - `python2.2.dll for Win32 debug`_ (md5_ 4b7d7f97e4bb8c4a60f56503ed5a4b8d)
 
 .. _md5: MD5
+.. _`stackless-381-export.tar.xz`: http://www.stackless.com/binaries/stackless-381-export.tar.xz
 .. _`stackless-380-export.tar.xz`: http://www.stackless.com/binaries/stackless-380-export.tar.xz
 .. _`stackless-379-export.tar.xz`: http://www.stackless.com/binaries/stackless-379-export.tar.xz
 .. _`stackless-378-export.tar.xz`: http://www.stackless.com/binaries/stackless-378-export.tar.xz
