@@ -159,7 +159,7 @@ Spanish Inquisition.
      method is now deprecated.
 
 .. [*] The original site is offline, the link points to a copy at the `Internet Archive Wayback Machine`_.
-     The last spapshot of the website can be found here:: `Last Site View`_.
+     The last spapshot of the website can be found here: `Last Site View`_.
 
 .. _Examples : https://github.com/stackless-dev/stacklessexamples
 
