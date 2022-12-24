@@ -159,12 +159,14 @@ Spanish Inquisition.
      method is now deprecated.
 
 .. [*] The original site is offline, the link points to a copy at the `Internet Archive Wayback Machine`_.
+     The last spapshot of the website can be found here:: `Last Site View`_.
 
 .. _Examples : https://github.com/stackless-dev/stacklessexamples
 
 .. The original site is no longer available: http://www.grant-olson.net/python/intro-to-stackless-python
 .. _`Introduction to Concurrent Programming with Stackless Python` : http://web.archive.org/web/20071001004937/http://members.verizon.net/olsongt/stackless/why_stackless.html
 .. _`Internet Archive Wayback Machine` : https://archive.org/web/
+.. _`Last Site View` : https://web.archive.org/web/20151008130932/http://www.stackless.com/
 
 .. _archives : http://www.stackless.com/pipermail/stackless
 .. _`mailing list` : http://www.stackless.com/mailman/listinfo/stackless
